@@ -1,0 +1,15 @@
+{
+ "doctype": "Number Card",
+ "name": "Hours Since Last T24 Sync",
+ "label": "Hours Since Last T24 Sync",
+ "module": "LBI Core Banking Integration",
+ "type": "Custom",
+ "method": "lbi_core_banking_integration.api.last_sync_card",
+ "document_type": "T24 Sync Log",
+ "is_public": 1,
+ "is_standard": 1,
+ "show_percentage_stats": 0,
+ "filters_json": "[]",
+ "dynamic_filters_json": "[]",
+ "color": "#2490ef"
+}

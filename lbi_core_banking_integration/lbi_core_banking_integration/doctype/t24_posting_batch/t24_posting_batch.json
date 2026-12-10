@@ -1,0 +1,236 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Posting Batch",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "external_reference",
+   "label": "External Reference",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1,
+   "description": "Unique per batch. Prevents the same source from being prepared twice."
+  },
+  {
+   "fieldname": "journal_entry",
+   "label": "ERPNext Journal Entry Reference",
+   "fieldtype": "Link",
+   "options": "Journal Entry",
+   "description": "Optional reference only. This app never creates or changes Journal Entries."
+  },
+  {
+   "fieldname": "connection",
+   "label": "T24 Connection Profile",
+   "fieldtype": "Link",
+   "options": "T24 Connection Settings",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cb1",
+   "label": null,
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "company",
+   "label": "Company",
+   "fieldtype": "Link",
+   "options": "Company",
+   "reqd": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "options": "Currency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sb_e",
+   "label": "Entries",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "debit_entries",
+   "label": "Debit Entries",
+   "fieldtype": "Table",
+   "options": "T24 Posting Entry"
+  },
+  {
+   "fieldname": "credit_entries",
+   "label": "Credit Entries",
+   "fieldtype": "Table",
+   "options": "T24 Posting Entry"
+  },
+  {
+   "fieldname": "sb_t",
+   "label": "Totals and Status",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_debit",
+   "label": "Total Debit",
+   "fieldtype": "Float",
+   "read_only": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "total_credit",
+   "label": "Total Credit",
+   "fieldtype": "Float",
+   "read_only": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "difference",
+   "label": "Difference",
+   "fieldtype": "Float",
+   "read_only": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "balanced_status",
+   "label": "Balanced Status",
+   "fieldtype": "Select",
+   "options": "Not Checked\nBalanced\nUnbalanced",
+   "default": "Not Checked",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb2",
+   "label": null,
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "verification_status",
+   "label": "Verification Status",
+   "fieldtype": "Select",
+   "options": "Not Verified\nDry Run Passed\nDry Run Failed",
+   "default": "Not Verified",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "authorization_status",
+   "label": "Authorization Status",
+   "fieldtype": "Select",
+   "options": "Not Authorized",
+   "default": "Not Authorized",
+   "read_only": 1,
+   "description": "Always Not Authorized in Phase 2.2: no authorization is ever sent."
+  },
+  {
+   "fieldname": "posting_status",
+   "label": "Posting Status",
+   "fieldtype": "Select",
+   "options": "Not Posted - Dry Run Only",
+   "default": "Not Posted - Dry Run Only",
+   "read_only": 1,
+   "in_list_view": 1,
+   "description": "Financial posting is disabled; this value cannot change."
+  },
+  {
+   "fieldname": "t24_batch_reference",
+   "label": "T24 Batch Reference",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "description": "Always empty: no T24 batch is created."
+  },
+  {
+   "fieldname": "sb_m",
+   "label": "Result",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "error_message",
+   "label": "Error Message",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "preview",
+   "label": "Preview of Proposed T24 Entries",
+   "fieldtype": "HTML",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "external_reference",
+  "journal_entry",
+  "connection",
+  "cb1",
+  "company",
+  "currency",
+  "sb_e",
+  "debit_entries",
+  "credit_entries",
+  "sb_t",
+  "total_debit",
+  "total_credit",
+  "difference",
+  "balanced_status",
+  "cb2",
+  "verification_status",
+  "authorization_status",
+  "posting_status",
+  "t24_batch_reference",
+  "sb_m",
+  "error_message",
+  "preview"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Auditor",
+   "read": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Posting Checker",
+   "read": 1,
+   "report": 1,
+   "export": 0
+  },
+  {
+   "role": "T24 Posting Maker",
+   "read": 1,
+   "report": 1,
+   "export": 0
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "autoname": "format:T24PB-{#####}",
+ "title_field": "external_reference"
+}

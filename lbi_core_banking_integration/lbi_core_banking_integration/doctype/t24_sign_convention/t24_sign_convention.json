@@ -1,0 +1,148 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Sign Convention",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "connection",
+   "label": "Connection Profile",
+   "fieldtype": "Link",
+   "options": "T24 Connection Settings",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "convention",
+   "label": "Sign Convention",
+   "fieldtype": "Select",
+   "options": "Positive = credit (increase), negative = debit (decrease)\nPositive = debit (decrease), negative = credit (increase)",
+   "reqd": 1,
+   "in_list_view": 1,
+   "description": "Meaning of the sign of statement entry amounts on customer accounts. Nothing is classified until this is verified and independently approved."
+  },
+  {
+   "fieldname": "evidence",
+   "label": "Evidence",
+   "fieldtype": "Small Text",
+   "reqd": 1,
+   "description": "How the convention was verified in T24 (screens, narratives, test entries)."
+  },
+  {
+   "fieldname": "observed_evidence",
+   "label": "Observed Consistency Check (computed)",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_rev",
+   "label": "Review",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "verification_status",
+   "label": "Verification Status",
+   "fieldtype": "Select",
+   "options": "Unverified\nVerified",
+   "default": "Unverified",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "approval_status",
+   "label": "Approval Status",
+   "fieldtype": "Select",
+   "options": "Pending\nApproved\nRejected\nSuperseded",
+   "default": "Pending",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "verified_by",
+   "label": "Verified By",
+   "fieldtype": "Link",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "verified_on",
+   "label": "Verified On",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_by",
+   "label": "Approved By",
+   "fieldtype": "Link",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_on",
+   "label": "Approved On",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_changed_by",
+   "label": "Last Changed By",
+   "fieldtype": "Link",
+   "options": "User",
+   "read_only": 1,
+   "description": "Creator or last material editor; cannot approve."
+  }
+ ],
+ "field_order": [
+  "connection",
+  "convention",
+  "evidence",
+  "observed_evidence",
+  "sb_rev",
+  "verification_status",
+  "approval_status",
+  "verified_by",
+  "verified_on",
+  "approved_by",
+  "approved_on",
+  "last_changed_by"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "export": 0,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Auditor",
+   "read": 1,
+   "report": 1
+  }
+ ],
+ "autoname": "format:T24SGN-{#####}",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "title_field": "connection"
+}

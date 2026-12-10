@@ -1,0 +1,9 @@
+{
+ "doctype": "Page",
+ "name": "chart-of-accounts-mapping",
+ "page_name": "chart-of-accounts-mapping",
+ "title": "Chart of Accounts Mapping",
+ "module": "LBI Core Banking Integration",
+ "standard": "Yes",
+ "roles": [{"role": "System Manager"}, {"role": "T24 Integration Manager"}, {"role": "Accounts Manager"}, {"role": "Accounts User"}]
+}

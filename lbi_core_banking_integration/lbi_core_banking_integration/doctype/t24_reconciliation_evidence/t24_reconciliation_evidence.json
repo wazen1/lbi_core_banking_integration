@@ -1,0 +1,188 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Reconciliation Evidence",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "event",
+   "label": "Accounting Event",
+   "fieldtype": "Link",
+   "options": "T24 Accounting Event",
+   "read_only": 1,
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "posting_batch",
+   "label": "T24 Posting Batch",
+   "fieldtype": "Link",
+   "options": "T24 Posting Batch",
+   "read_only": 1
+  },
+  {
+   "fieldname": "company",
+   "label": "Company",
+   "fieldtype": "Link",
+   "options": "Company",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "connection",
+   "label": "Connection Profile",
+   "fieldtype": "Link",
+   "options": "T24 Connection Settings",
+   "read_only": 1
+  },
+  {
+   "fieldname": "t24_company",
+   "label": "T24 Company",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb",
+   "label": null,
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reconciliation_status",
+   "label": "Reconciliation Result",
+   "fieldtype": "Select",
+   "options": "Not Attempted\nAwaiting T24 Execution\nNo Matching Entries\nPotential Match\nAmbiguous Match\nAmount Mismatch\nCurrency Mismatch\nDate Mismatch\nInsufficient Evidence\nVerification Failed\nReconciled",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "description": "Reconciled is reserved for verified T24 execution with reliable final posting evidence and cannot be assigned."
+  },
+  {
+   "fieldname": "evidence_class",
+   "label": "Evidence Class",
+   "fieldtype": "Select",
+   "options": "Local accounting evidence\nHistorical T24 data\nProposed posting information\nVerified final posting evidence",
+   "read_only": 1
+  },
+  {
+   "fieldname": "retrieved_on",
+   "label": "Retrieval Timestamp",
+   "fieldtype": "Datetime",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "checked_by",
+   "label": "Checked By",
+   "fieldtype": "Link",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb",
+   "label": "Evidence",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "enquiries",
+   "label": "Enquiries and Verified Selection Criteria",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "t24_entry_ids",
+   "label": "T24 Entry Identifiers",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_reference",
+   "label": "Source Document Reference",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "matching_rules",
+   "label": "Matching Rules",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "line_results",
+   "label": "Per-line Results",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "limitations",
+   "label": "Evidence Limitations",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "event",
+  "posting_batch",
+  "company",
+  "connection",
+  "t24_company",
+  "cb",
+  "reconciliation_status",
+  "evidence_class",
+  "retrieved_on",
+  "checked_by",
+  "sb",
+  "enquiries",
+  "t24_entry_ids",
+  "source_reference",
+  "matching_rules",
+  "line_results",
+  "limitations"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "T24 Integration Auditor",
+   "read": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "T24 Posting Checker",
+   "read": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Posting Maker",
+   "read": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts User",
+   "read": 1,
+   "report": 1
+  }
+ ],
+ "autoname": "format:T24EVD-{#####}",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "title_field": "event"
+}

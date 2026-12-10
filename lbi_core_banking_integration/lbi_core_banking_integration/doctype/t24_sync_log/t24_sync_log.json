@@ -1,0 +1,150 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Sync Log",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "editable_grid": 1,
+ "track_changes": 0,
+ "fields": [
+  {
+   "fieldname": "sync_type",
+   "label": "Synchronization Type",
+   "fieldtype": "Select",
+   "options": "Category\nAccount\nFinancial Report\nReport Line\nReport Line Content\nCustomer\nCustomer Details\nCustomer Basic Details\nCustomer Address and Contact\nCustomer Refresh\nAll\nConnection Test\nDWH Customers\nDWH Accounts\nDWH Statements\nDWH Reference\nDWH Cards\nDWH Documents\nDWH GL & Balances\nDWH KYC",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "connection",
+   "label": "Connection Profile",
+   "fieldtype": "Link",
+   "options": "T24 Connection Settings",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "reference",
+   "label": "Reference (CIF / Category)",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Running\nSuccess\nPartial\nFailed",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "sb1",
+   "label": null,
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "start_time",
+   "label": "Start Date and Time",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "end_time",
+   "label": "End Date and Time",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb1",
+   "label": null,
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "retrieved_records",
+   "label": "Retrieved Records",
+   "fieldtype": "Int",
+   "read_only": 1
+  },
+  {
+   "fieldname": "created_records",
+   "label": "Created Records",
+   "fieldtype": "Int",
+   "read_only": 1
+  },
+  {
+   "fieldname": "updated_records",
+   "label": "Updated Records",
+   "fieldtype": "Int",
+   "read_only": 1
+  },
+  {
+   "fieldname": "failed_records",
+   "label": "Failed Records",
+   "fieldtype": "Int",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb2",
+   "label": null,
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "error_message",
+   "label": "Error Message",
+   "fieldtype": "Long Text",
+   "read_only": 1
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 0,
+   "create": 0,
+   "delete": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "write": 0,
+   "create": 0,
+   "delete": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 0,
+   "create": 0,
+   "delete": 0,
+   "export": 1,
+   "report": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "field_order": [
+  "sync_type",
+  "connection",
+  "reference",
+  "status",
+  "sb1",
+  "start_time",
+  "end_time",
+  "cb1",
+  "retrieved_records",
+  "created_records",
+  "updated_records",
+  "failed_records",
+  "sb2",
+  "error_message"
+ ],
+ "autoname": "format:T24LOG-{YYYY}-{#####}",
+ "in_create": 1
+}

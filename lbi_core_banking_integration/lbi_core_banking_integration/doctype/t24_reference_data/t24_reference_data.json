@@ -1,0 +1,139 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Reference Data",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "ref_key",
+   "label": "Unique Key",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "ref_type",
+   "label": "Reference Type",
+   "fieldtype": "Select",
+   "options": "Sector\nIndustry\nCountry\nCurrency\nCompany\nBranch\nCustomer Status\nAccount Officer\nTransaction Code\nAccount Class\nPosting Restriction\nLanguage\nCard Type\nCard Status\nDocument Type",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "ref_id",
+   "label": "Identifier",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "description",
+   "label": "Description",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "other_columns",
+   "label": "Other Returned Columns",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_lin",
+   "label": "Lineage",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "connection",
+   "label": "Connection Profile",
+   "fieldtype": "Link",
+   "options": "T24 Connection Settings",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "t24_company",
+   "label": "T24 Company",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_enquiry",
+   "label": "Source Enquiry",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_criteria",
+   "label": "Source Criteria",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sync_log",
+   "label": "Synchronization Run",
+   "fieldtype": "Link",
+   "options": "T24 Sync Log",
+   "read_only": 1
+  },
+  {
+   "fieldname": "retrieved_on",
+   "label": "Retrieval Timestamp",
+   "fieldtype": "Datetime",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "verification_status",
+   "label": "Verification Status",
+   "fieldtype": "Data",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "ref_key",
+  "ref_type",
+  "ref_id",
+  "description",
+  "other_columns",
+  "sb_lin",
+  "connection",
+  "t24_company",
+  "source_enquiry",
+  "source_criteria",
+  "sync_log",
+  "retrieved_on",
+  "verification_status"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Auditor",
+   "read": 1,
+   "report": 1
+  }
+ ],
+ "autoname": "format:T24REF-{#####}",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "title_field": "ref_id"
+}

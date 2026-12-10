@@ -1,0 +1,453 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Accounting Event",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "event_key",
+   "label": "Unique Event Key",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "unique": 1,
+   "description": "company|source doctype|source document"
+  },
+  {
+   "fieldname": "company",
+   "label": "ERPNext Company",
+   "fieldtype": "Link",
+   "options": "Company",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "t24_company",
+   "label": "T24 Company",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_doctype",
+   "label": "Source DocType",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "source_name",
+   "label": "Source Document",
+   "fieldtype": "Dynamic Link",
+   "options": "source_doctype",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "source_event_type",
+   "label": "Source Event Type",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_standard_filter": 1,
+   "description": "e.g. the Journal Entry voucher type"
+  },
+  {
+   "fieldname": "source_doc_status",
+   "label": "Source Document Status",
+   "fieldtype": "Select",
+   "options": "Draft\nSubmitted\nCancelled",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb1",
+   "label": null,
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "posting_date",
+   "label": "Posting Date",
+   "fieldtype": "Date",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "company_currency",
+   "label": "Company Currency",
+   "fieldtype": "Link",
+   "options": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "account_currencies",
+   "label": "Account Currencies",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "multi_currency",
+   "label": "Multi-currency",
+   "fieldtype": "Check",
+   "read_only": 1
+  },
+  {
+   "fieldname": "finance_book",
+   "label": "Finance Book",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "cost_center",
+   "label": "Cost Center",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_t",
+   "label": "Totals",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_debit",
+   "label": "Total Debit",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "options": "company_currency"
+  },
+  {
+   "fieldname": "total_credit",
+   "label": "Total Credit",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "options": "company_currency"
+  },
+  {
+   "fieldname": "difference",
+   "label": "Difference",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "options": "company_currency"
+  },
+  {
+   "fieldname": "sb_s",
+   "label": "Status",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "integration_status",
+   "label": "Integration Status",
+   "fieldtype": "Select",
+   "options": "Not Integrated\nMissing Mapping\nPending Mapping Approval\nValidation Failed\nDraft Posting Batch\nDry Run Completed\nReady for Review\nPosting Disabled\nPosted\nReconciled\nSource Cancelled",
+   "default": "Not Integrated",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "mapping_status",
+   "label": "Mapping Status",
+   "fieldtype": "Select",
+   "options": "Not Evaluated\nComplete\nMissing\nPending\nAmbiguous",
+   "default": "Not Evaluated",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "validation_status",
+   "label": "Validation Status",
+   "fieldtype": "Select",
+   "options": "Not Run\nPassed\nIncomplete\nFailed",
+   "default": "Not Run",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cancellation_status",
+   "label": "Cancellation Status",
+   "fieldtype": "Select",
+   "options": "Active\nCancelled",
+   "default": "Active",
+   "read_only": 1
+  },
+  {
+   "fieldname": "processing_error",
+   "label": "Processing Error",
+   "fieldtype": "Check",
+   "read_only": 1,
+   "description": "The integration hook failed for this document; recovery is required."
+  },
+  {
+   "fieldname": "posting_state",
+   "label": "Posting",
+   "fieldtype": "Data",
+   "default": "Posting Disabled",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb2",
+   "label": null,
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "posting_batch",
+   "label": "T24 Posting Batch",
+   "fieldtype": "Link",
+   "options": "T24 Posting Batch",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from_event",
+   "label": "Amended From Event",
+   "fieldtype": "Link",
+   "options": "T24 Accounting Event",
+   "read_only": 1
+  },
+  {
+   "fieldname": "fingerprint",
+   "label": "Source Fingerprint",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "first_processed",
+   "label": "First Processed",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_attempt",
+   "label": "Last Processing Attempt",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_e",
+   "label": "Details",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "error_details",
+   "label": "Errors / Validation Messages",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "posting_blockers",
+   "label": "Posting Blockers",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "snapshot",
+   "label": "Source Snapshot",
+   "fieldtype": "Code",
+   "options": "JSON",
+   "read_only": 1,
+   "description": "Immutable copy of the accounting rows at first capture (accounts and amounts only)."
+  },
+  {
+   "fieldname": "sb_q",
+   "label": "Posting Queue",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "queue_status",
+   "label": "Queue Status",
+   "fieldtype": "Select",
+   "options": "Draft\nMissing Mapping\nPending Mapping Approval\nValidation Failed\nDry Run Completed\nPending Review\nPending Approval\nRejected\nApproved - Posting On Hold\nSource Cancelled\nPosting\nPosting Failed\nPosted\nReconciled\nReversal Pending\nReversed",
+   "default": "Draft",
+   "read_only": 1,
+   "in_standard_filter": 1,
+   "description": "Changed only by the workflow. Posting/Posting Failed/Posted/Reconciled/Reversal Pending/Reversed are reserved and cannot be assigned."
+  },
+  {
+   "fieldname": "review_status",
+   "label": "Review Status",
+   "fieldtype": "Select",
+   "options": "Not Submitted\nSubmitted for Review\nReturned for Correction",
+   "default": "Not Submitted",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approval_status",
+   "label": "Approval Status",
+   "fieldtype": "Select",
+   "options": "Not Requested\nPending\nApproved\nRejected\nInvalidated",
+   "default": "Not Requested",
+   "read_only": 1,
+   "in_standard_filter": 1,
+   "description": "Local approval only. It is NOT a T24 authorization and does not post anything."
+  },
+  {
+   "fieldname": "submitted_by",
+   "label": "Maker (Submitted By)",
+   "fieldtype": "Link",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "submitted_on",
+   "label": "Submitted On",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reviewed_by",
+   "label": "Reviewed By",
+   "fieldtype": "Link",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_by",
+   "label": "Approved By (Checker)",
+   "fieldtype": "Link",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_on",
+   "label": "Approved On",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_decision_reason",
+   "label": "Last Decision Reason",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_material_editor",
+   "label": "Last Material Editor",
+   "fieldtype": "Link",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "submitted_signature",
+   "label": "Submitted Signature",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_signature",
+   "label": "Approved Signature",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_signature",
+   "label": "Current Signature",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "signature_parts",
+   "label": "Signature Parts",
+   "fieldtype": "Code",
+   "options": "JSON",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "event_key",
+  "company",
+  "t24_company",
+  "source_doctype",
+  "source_name",
+  "source_event_type",
+  "source_doc_status",
+  "cb1",
+  "posting_date",
+  "company_currency",
+  "account_currencies",
+  "multi_currency",
+  "finance_book",
+  "cost_center",
+  "sb_t",
+  "total_debit",
+  "total_credit",
+  "difference",
+  "sb_s",
+  "integration_status",
+  "mapping_status",
+  "validation_status",
+  "cancellation_status",
+  "processing_error",
+  "posting_state",
+  "cb2",
+  "posting_batch",
+  "amended_from_event",
+  "fingerprint",
+  "first_processed",
+  "last_attempt",
+  "sb_e",
+  "error_details",
+  "posting_blockers",
+  "snapshot",
+  "sb_q",
+  "queue_status",
+  "review_status",
+  "approval_status",
+  "submitted_by",
+  "submitted_on",
+  "reviewed_by",
+  "approved_by",
+  "approved_on",
+  "last_decision_reason",
+  "last_material_editor",
+  "submitted_signature",
+  "approved_signature",
+  "current_signature",
+  "signature_parts"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts User",
+   "read": 1,
+   "report": 1,
+   "export": 0
+  },
+  {
+   "role": "T24 Integration Auditor",
+   "read": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Posting Checker",
+   "read": 1,
+   "report": 1,
+   "export": 0
+  },
+  {
+   "role": "T24 Posting Maker",
+   "read": 1,
+   "report": 1,
+   "export": 0
+  }
+ ],
+ "autoname": "format:T24ACE-{#####}",
+ "title_field": "source_name",
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

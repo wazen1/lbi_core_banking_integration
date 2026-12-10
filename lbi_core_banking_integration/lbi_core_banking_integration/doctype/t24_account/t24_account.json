@@ -1,0 +1,226 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Account",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "editable_grid": 1,
+ "track_changes": 0,
+ "fields": [
+  {
+   "fieldname": "t24_key",
+   "label": "Unique Key",
+   "fieldtype": "Data",
+   "unique": 1,
+   "read_only": 1,
+   "hidden": 0
+  },
+  {
+   "fieldname": "connection",
+   "label": "Connection Profile",
+   "fieldtype": "Link",
+   "options": "T24 Connection Settings",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "t24_company",
+   "label": "T24 Company",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "t24_record_id",
+   "label": "T24 Record ID",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "account_number",
+   "label": "Account Number",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "description",
+   "label": "Description",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "last_synchronization",
+   "label": "Last Synchronization Date",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "category_code",
+   "label": "Category Code (as returned by T24)",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "t24_category",
+   "label": "T24 Category (matched by code)",
+   "fieldtype": "Link",
+   "options": "T24 Category",
+   "read_only": 1
+  },
+  {
+   "fieldname": "product",
+   "label": "Product",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "account_officer",
+   "label": "Account Officer",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "customer_cif",
+   "label": "Customer CIF",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "customer",
+   "label": "T24 Customer",
+   "fieldtype": "Link",
+   "options": "T24 Customer",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "mnemonic",
+   "label": "Mnemonic",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "limit_ref",
+   "label": "Limit Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "posting_restrict",
+   "label": "Posting Restriction",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "int_booking",
+   "label": "Interest Booking",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "condition_group",
+   "label": "Condition Group",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "product_name",
+   "label": "Product (name as returned)",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "ownership_status",
+   "label": "Ownership Status",
+   "fieldtype": "Select",
+   "options": "Unresolved\nVerified Customer\nVerified Internal (no customer)",
+   "default": "Unresolved",
+   "in_standard_filter": 1,
+   "description": "Set only from an authoritative T24 selection on ACCOUNT.CUSTOMER."
+  },
+  {
+   "fieldname": "source_enquiry",
+   "label": "Source Enquiry",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "source_sync_log",
+   "label": "Synchronization Run",
+   "fieldtype": "Link",
+   "options": "T24 Sync Log"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 0,
+   "create": 0,
+   "delete": 0,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "write": 0,
+   "create": 0,
+   "delete": 0,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 0,
+   "create": 0,
+   "delete": 0,
+   "export": 1,
+   "report": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "field_order": [
+  "t24_key",
+  "connection",
+  "t24_company",
+  "t24_record_id",
+  "account_number",
+  "description",
+  "currency",
+  "status",
+  "last_synchronization",
+  "category_code",
+  "t24_category",
+  "product",
+  "account_officer",
+  "customer_cif",
+  "customer",
+  "mnemonic",
+  "limit_ref",
+  "posting_restrict",
+  "int_booking",
+  "condition_group",
+  "product_name",
+  "ownership_status",
+  "source_enquiry",
+  "source_sync_log"
+ ],
+ "autoname": "field:t24_key",
+ "in_create": 1,
+ "title_field": "description",
+ "search_fields": "t24_record_id,description"
+}

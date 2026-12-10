@@ -1,0 +1,213 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Asset Event",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "idempotency_key",
+   "label": "Idempotency Key",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "unique": 1,
+   "description": "company|asset|journal entry|finance book|schedule row|posting date"
+  },
+  {
+   "fieldname": "company",
+   "label": "Company",
+   "fieldtype": "Link",
+   "options": "Company",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "asset",
+   "label": "Asset",
+   "fieldtype": "Link",
+   "options": "Asset",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "asset_category",
+   "label": "Asset Category",
+   "fieldtype": "Link",
+   "options": "Asset Category",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "finance_book",
+   "label": "Finance Book",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "cb1",
+   "label": null,
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "journal_entry",
+   "label": "Source Journal Entry",
+   "fieldtype": "Link",
+   "options": "Journal Entry",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "schedule_ref",
+   "label": "Depreciation Schedule",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "schedule_row",
+   "label": "Schedule Row",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "posting_date",
+   "label": "Posting Date",
+   "fieldtype": "Date",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "amount",
+   "label": "Amount",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1,
+   "options": "currency"
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "options": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_state",
+   "label": "Source State",
+   "fieldtype": "Select",
+   "options": "Submitted\nCancelled",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb",
+   "label": "Integration",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "integration_status",
+   "label": "Integration Status",
+   "fieldtype": "Select",
+   "options": "Not Integrated\nMissing Mapping\nPending Mapping Approval\nValidation Failed\nDraft Posting Batch\nDry Run Completed\nReady for Review\nPosting Disabled\nPosted\nReconciled\nSource Cancelled",
+   "default": "Not Integrated",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "posting_state",
+   "label": "Posting",
+   "fieldtype": "Data",
+   "default": "Posting Disabled",
+   "read_only": 1
+  },
+  {
+   "fieldname": "posting_batch",
+   "label": "T24 Posting Batch",
+   "fieldtype": "Link",
+   "options": "T24 Posting Batch",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_processed",
+   "label": "Last Processed",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "validation_message",
+   "label": "Reasons / Validation Messages",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "accounting_event",
+   "label": "Accounting Event",
+   "fieldtype": "Link",
+   "options": "T24 Accounting Event",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "idempotency_key",
+  "company",
+  "asset",
+  "asset_category",
+  "finance_book",
+  "cb1",
+  "journal_entry",
+  "schedule_ref",
+  "schedule_row",
+  "posting_date",
+  "amount",
+  "currency",
+  "source_state",
+  "sb",
+  "integration_status",
+  "posting_state",
+  "posting_batch",
+  "accounting_event",
+  "last_processed",
+  "validation_message"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts User",
+   "read": 1,
+   "report": 1,
+   "export": 0
+  }
+ ],
+ "autoname": "format:T24AE-{#####}",
+ "title_field": "journal_entry",
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

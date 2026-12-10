@@ -1,0 +1,9 @@
+{
+ "doctype": "Page",
+ "name": "financial-reconciliation",
+ "page_name": "financial-reconciliation",
+ "title": "Financial Verification",
+ "module": "LBI Core Banking Integration",
+ "standard": "Yes",
+ "roles": [{"role": "System Manager"}, {"role": "T24 Integration Manager"}, {"role": "Accounts Manager"}]
+}

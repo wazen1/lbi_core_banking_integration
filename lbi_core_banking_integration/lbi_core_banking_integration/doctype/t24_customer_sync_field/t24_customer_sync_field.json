@@ -1,0 +1,23 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Customer Sync Field",
+ "module": "LBI Core Banking Integration",
+ "istable": 1,
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "autoname": "hash",
+ "fields": [
+  {
+   "fieldname": "field_name",
+   "label": "Customer Field",
+   "fieldtype": "Select",
+   "options": "customer_name\nshort_name\nmnemonic\ncustomer_type\ncustomer_status\nclient_status\nbranch\nlanguage\ncustomer_since\nnationality\nresidence\nsector\nindustry\ntarget_group\naccount_officer\ncustomer_segment\nrelationship_manager\ninternet_banking\nmobile_banking\nsecure_message\npreferred_channel\ncommunication_type\nconfidential_indicator\nfull_name\nphone_number\noffice_phone_number\nmobile_number\nemail\naddress\nstreet\nbuilding_name\nbuilding_number\nflat_number\npost_code\npo_box\naddress_type\ncity\ncountry",
+   "reqd": 1,
+   "in_list_view": 1
+  }
+ ],
+ "field_order": [
+  "field_name"
+ ],
+ "permissions": []
+}

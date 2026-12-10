@@ -1,0 +1,449 @@
+{
+ "doctype": "Workspace",
+ "name": "Core Banking Integration",
+ "label": "Core Banking Integration",
+ "title": "Core Banking Integration",
+ "module": "LBI Core Banking Integration",
+ "public": 1,
+ "is_hidden": 0,
+ "icon": "bank",
+ "indicator_color": "blue",
+ "sequence_id": 50.0,
+ "content": "[{\"id\": \"h0\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Overview</b></span>\", \"col\": 12}}, {\"id\": \"n0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"T24 Connected Profiles\", \"col\": 3}}, {\"id\": \"n1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"T24 Categories Synchronized\", \"col\": 3}}, {\"id\": \"n2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"T24 Accounts Synchronized\", \"col\": 3}}, {\"id\": \"n3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"T24 Accounts Mapped\", \"col\": 3}}, {\"id\": \"n4\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"T24 Customers Synchronized\", \"col\": 3}}, {\"id\": \"n5\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Hours Since Last T24 Sync\", \"col\": 3}}, {\"id\": \"n6\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"T24 Synchronization Errors\", \"col\": 3}}, {\"id\": \"c0\", \"type\": \"card\", \"data\": {\"card_name\": \"Connection Settings\", \"col\": 4}}, {\"id\": \"c1\", \"type\": \"card\", \"data\": {\"card_name\": \"T24 Categories\", \"col\": 4}}, {\"id\": \"c2\", \"type\": \"card\", \"data\": {\"card_name\": \"T24 Accounts\", \"col\": 4}}, {\"id\": \"c3\", \"type\": \"card\", \"data\": {\"card_name\": \"Financial Reports\", \"col\": 4}}, {\"id\": \"c4\", \"type\": \"card\", \"data\": {\"card_name\": \"Account Mapping\", \"col\": 4}}, {\"id\": \"c5\", \"type\": \"card\", \"data\": {\"card_name\": \"T24 Customers\", \"col\": 4}}, {\"id\": \"c6\", \"type\": \"card\", \"data\": {\"card_name\": \"Synchronization\", \"col\": 4}}, {\"id\": \"c7\", \"type\": \"card\", \"data\": {\"card_name\": \"Synchronization Logs\", \"col\": 4}}, {\"id\": \"c8\", \"type\": \"card\", \"data\": {\"card_name\": \"Accounting Test Environment\", \"col\": 4}}, {\"id\": \"c9\", \"type\": \"card\", \"data\": {\"card_name\": \"Financial Reconciliation\", \"col\": 4}}, {\"id\": \"c10\", \"type\": \"card\", \"data\": {\"card_name\": \"Chart of Accounts Mapping\", \"col\": 4}}, {\"id\": \"c11\", \"type\": \"card\", \"data\": {\"card_name\": \"Asset Integration\", \"col\": 4}}, {\"id\": \"c12\", \"type\": \"card\", \"data\": {\"card_name\": \"Accounting Integration\", \"col\": 4}}, {\"id\": \"c13\", \"type\": \"card\", \"data\": {\"card_name\": \"Financial Posting Queue\", \"col\": 4}}]",
+ "number_cards": [
+  {
+   "label": "T24 Connected Profiles",
+   "number_card_name": "T24 Connected Profiles"
+  },
+  {
+   "label": "T24 Categories Synchronized",
+   "number_card_name": "T24 Categories Synchronized"
+  },
+  {
+   "label": "T24 Accounts Synchronized",
+   "number_card_name": "T24 Accounts Synchronized"
+  },
+  {
+   "label": "T24 Accounts Mapped",
+   "number_card_name": "T24 Accounts Mapped"
+  },
+  {
+   "label": "T24 Customers Synchronized",
+   "number_card_name": "T24 Customers Synchronized"
+  },
+  {
+   "label": "Hours Since Last T24 Sync",
+   "number_card_name": "Hours Since Last T24 Sync"
+  },
+  {
+   "label": "T24 Synchronization Errors",
+   "number_card_name": "T24 Synchronization Errors"
+  }
+ ],
+ "shortcuts": [],
+ "links": [
+  {
+   "type": "Card Break",
+   "label": "Connection Settings",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Connection Settings",
+   "link_type": "DocType",
+   "link_to": "T24 Connection Settings",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "T24 Categories",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Category",
+   "link_type": "DocType",
+   "link_to": "T24 Category",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "T24 Accounts",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Account",
+   "link_type": "DocType",
+   "link_to": "T24 Account",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Financial Reports",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 2,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Financial Report",
+   "link_type": "DocType",
+   "link_to": "T24 Financial Report",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Report Line",
+   "link_type": "DocType",
+   "link_to": "T24 Report Line",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Account Mapping",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Account Mapping",
+   "link_type": "DocType",
+   "link_to": "T24 Account Mapping",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "T24 Customers",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 2,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Customer",
+   "link_type": "DocType",
+   "link_to": "T24 Customer",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Customer 360",
+   "link_type": "Page",
+   "link_to": "customer-360",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Synchronization",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Connection Settings",
+   "link_type": "DocType",
+   "link_to": "T24 Connection Settings",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Synchronization Logs",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Sync Log",
+   "link_type": "DocType",
+   "link_to": "T24 Sync Log",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Accounting Test Environment",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 4,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Posting Batch (Dry Run Preview)",
+   "link_type": "DocType",
+   "link_to": "T24 Posting Batch",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Accounting Test Company",
+   "link_type": "DocType",
+   "link_to": "Company",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Asset Category",
+   "link_type": "DocType",
+   "link_to": "Asset Category",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Asset",
+   "link_type": "DocType",
+   "link_to": "Asset",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Financial Reconciliation",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 6,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Account Mapping",
+   "link_type": "DocType",
+   "link_to": "T24 Account Mapping",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Posting Batch",
+   "link_type": "DocType",
+   "link_to": "T24 Posting Batch",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Statement / Category Entry Preview and Batch Verification",
+   "link_type": "Page",
+   "link_to": "financial-reconciliation",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Reconciliation Results",
+   "link_type": "DocType",
+   "link_to": "T24 Financial Reconciliation",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Synchronization Logs",
+   "link_type": "DocType",
+   "link_to": "T24 Sync Log",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Chart of Accounts Mapping",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Chart of Accounts Mapping (Visual)",
+   "link_type": "Page",
+   "link_to": "chart-of-accounts-mapping",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Accounting Terminology",
+   "link_type": "DocType",
+   "link_to": "T24 Accounting Term",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Asset Integration",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 3,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Asset Integration Dashboard",
+   "link_type": "Page",
+   "link_to": "asset-integration-dashboard",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Asset Event",
+   "link_type": "DocType",
+   "link_to": "T24 Asset Event",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Asset",
+   "link_type": "DocType",
+   "link_to": "Asset",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Accounting Integration",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 3,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Accounting Integration Dashboard",
+   "link_type": "Page",
+   "link_to": "accounting-integration-dashboard",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Accounting Event",
+   "link_type": "DocType",
+   "link_to": "T24 Accounting Event",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Journal Entry",
+   "link_type": "DocType",
+   "link_to": "Journal Entry",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Financial Posting Queue",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 2,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Financial Posting Queue",
+   "link_type": "Page",
+   "link_to": "financial-posting-queue",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Integration Audit Trail",
+   "link_type": "DocType",
+   "link_to": "T24 Integration Audit",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  }
+ ],
+ "roles": []
+}

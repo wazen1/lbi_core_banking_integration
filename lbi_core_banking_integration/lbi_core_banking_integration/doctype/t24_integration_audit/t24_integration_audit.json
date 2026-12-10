@@ -1,0 +1,140 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Integration Audit",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "event",
+   "label": "Accounting Event",
+   "fieldtype": "Link",
+   "options": "T24 Accounting Event",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "company",
+   "label": "Company",
+   "fieldtype": "Link",
+   "options": "Company",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "action",
+   "label": "Action",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "previous_status",
+   "label": "Previous Status",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "new_status",
+   "label": "New Status",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "cb",
+   "label": null,
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "user",
+   "label": "User",
+   "fieldtype": "Link",
+   "options": "User",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "timestamp",
+   "label": "Timestamp",
+   "fieldtype": "Datetime",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "fingerprint",
+   "label": "Record Fingerprint",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reason",
+   "label": "Reason",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "details",
+   "label": "Details",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "event",
+  "company",
+  "action",
+  "previous_status",
+  "new_status",
+  "cb",
+  "user",
+  "timestamp",
+  "fingerprint",
+  "reason",
+  "details"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Auditor",
+   "read": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Posting Checker",
+   "read": 1,
+   "report": 1,
+   "export": 0
+  },
+  {
+   "role": "T24 Posting Maker",
+   "read": 1,
+   "report": 1,
+   "export": 0
+  }
+ ],
+ "autoname": "format:T24AUD-{#######}",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "title_field": "action"
+}

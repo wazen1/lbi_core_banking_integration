@@ -1,0 +1,91 @@
+{
+ "doctype": "DocType",
+ "name": "T24 KYC Authorization",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "connection",
+   "label": "Connection Profile",
+   "fieldtype": "Link",
+   "options": "T24 Connection Settings",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "allow_identity",
+   "label": "Identity and social data",
+   "fieldtype": "Check",
+   "description": "Date of birth, age, gender, marital status, number of dependents."
+  },
+  {
+   "fieldname": "allow_address",
+   "label": "Address",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "allow_contact",
+   "label": "Contact channels",
+   "fieldtype": "Check",
+   "description": "Phones, e-mail, fax, preferred channel, communication type, e-banking flags."
+  },
+  {
+   "fieldname": "authorized_by",
+   "label": "Authorized By",
+   "fieldtype": "Link",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "authorized_on",
+   "label": "Authorized On",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "note",
+   "label": "Authorization Note",
+   "fieldtype": "Small Text",
+   "reqd": 1,
+   "description": "Who authorized this and for what purpose."
+  }
+ ],
+ "field_order": [
+  "connection",
+  "allow_identity",
+  "allow_address",
+  "allow_contact",
+  "authorized_by",
+  "authorized_on",
+  "note"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1
+  },
+  {
+   "role": "T24 Integration Auditor",
+   "read": 1
+  }
+ ],
+ "autoname": "format:T24KYCA-{#####}",
+ "title_field": "connection",
+ "sort_field": "creation",
+ "sort_order": "DESC"
+}

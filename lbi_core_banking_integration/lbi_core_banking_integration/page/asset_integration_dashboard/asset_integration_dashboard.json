@@ -1,0 +1,9 @@
+{
+ "doctype": "Page",
+ "name": "asset-integration-dashboard",
+ "page_name": "asset-integration-dashboard",
+ "title": "Asset Integration Dashboard",
+ "module": "LBI Core Banking Integration",
+ "standard": "Yes",
+ "roles": [{"role": "System Manager"}, {"role": "T24 Integration Manager"}, {"role": "Accounts Manager"}, {"role": "Accounts User"}]
+}

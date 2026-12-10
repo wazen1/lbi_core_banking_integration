@@ -1,0 +1,79 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Accounting Term",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "term",
+   "label": "Abbreviation / Term",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1,
+   "description": "Matched after lower-casing, removing punctuation and splitting compound words (e.g. ProvDepr = prov depr)."
+  },
+  {
+   "fieldname": "expansion",
+   "label": "Meaning",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1,
+   "description": "English accounting wording used for matching. Arabic terms map to the same English wording."
+  },
+  {
+   "fieldname": "language",
+   "label": "Language",
+   "fieldtype": "Select",
+   "options": "English\nArabic",
+   "default": "English",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "notes",
+   "label": "Notes",
+   "fieldtype": "Small Text"
+  }
+ ],
+ "field_order": [
+  "term",
+  "expansion",
+  "language",
+  "enabled",
+  "notes"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1
+  }
+ ],
+ "autoname": "field:term",
+ "title_field": "term",
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

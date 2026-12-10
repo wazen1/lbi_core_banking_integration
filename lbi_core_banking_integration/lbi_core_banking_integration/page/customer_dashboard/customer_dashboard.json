@@ -1,0 +1,9 @@
+{
+ "doctype": "Page",
+ "name": "customer-dashboard",
+ "page_name": "customer-dashboard",
+ "title": "Customer Dashboard",
+ "module": "LBI Core Banking Integration",
+ "standard": "Yes",
+ "roles": [{"role": "System Manager"}, {"role": "T24 Integration Manager"}, {"role": "Accounts Manager"}, {"role": "T24 Integration Auditor"}]
+}

@@ -1,0 +1,74 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Sync Source",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "editable_grid": 1,
+ "track_changes": 0,
+ "fields": [
+  {
+   "fieldname": "entity",
+   "label": "Entity",
+   "fieldtype": "Select",
+   "options": "Category\nAccount\nFinancial Report\nReport Line\nReport Line Content\nCustomer\nCustomer Details\nCustomer Basic Details\nCustomer Address and Contact",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "enquiry_name",
+   "label": "T24 Enquiry / Application",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "description": "Enquiry name used with OFS ENQUIRY.SELECT (SOAP/OFS method)."
+  },
+  {
+   "fieldname": "selection_criteria",
+   "label": "Selection Criteria",
+   "fieldtype": "Data",
+   "description": "Optional source-side OFS selection, e.g. FIELD:EQ=value (one criterion). Customer sources must use the {cif} placeholder, e.g. @ID:EQ={cif}. | معيار اختيار؛ استخدم {cif} لمصادر العملاء."
+  },
+  {
+   "fieldname": "rest_path",
+   "label": "REST Resource Path",
+   "fieldtype": "Data",
+   "description": "Path appended to the REST Service Path (REST method). Must be verified against the TAFJ REST service contract."
+  },
+  {
+   "fieldname": "max_records",
+   "label": "Max Records",
+   "fieldtype": "Int",
+   "default": "50",
+   "in_list_view": 1,
+   "description": "Sample size cap for Phase 1. 0 = no limit."
+  },
+  {
+   "fieldname": "column_map",
+   "label": "Column Mapping (JSON)",
+   "fieldtype": "Code",
+   "options": "JSON",
+   "description": "Optional. {\"target_field\": \"T24 column header or 0-based index\"}. Leave blank to auto-match headers to field names."
+  }
+ ],
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "field_order": [
+  "entity",
+  "enabled",
+  "enquiry_name",
+  "selection_criteria",
+  "rest_path",
+  "max_records",
+  "column_map"
+ ],
+ "istable": 1,
+ "autoname": "hash"
+}

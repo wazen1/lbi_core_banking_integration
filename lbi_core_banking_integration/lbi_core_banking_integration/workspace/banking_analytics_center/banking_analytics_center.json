@@ -1,0 +1,624 @@
+{
+ "doctype": "Workspace",
+ "name": "Banking Analytics Center",
+ "label": "Banking Analytics Center",
+ "title": "Banking Analytics Center",
+ "module": "LBI Core Banking Integration",
+ "public": 1,
+ "is_hidden": 0,
+ "icon": "chart",
+ "indicator_color": "blue",
+ "sequence_id": 52.0,
+ "content": "[{\"id\": \"h0\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Banking Analytics Center</b></span>\", \"col\": 12}}, {\"id\": \"c0\", \"type\": \"card\", \"data\": {\"card_name\": \"Overview\", \"col\": 4}}, {\"id\": \"c1\", \"type\": \"card\", \"data\": {\"card_name\": \"Customers\", \"col\": 4}}, {\"id\": \"c2\", \"type\": \"card\", \"data\": {\"card_name\": \"Accounts\", \"col\": 4}}, {\"id\": \"c3\", \"type\": \"card\", \"data\": {\"card_name\": \"Customer Accounts\", \"col\": 4}}, {\"id\": \"c4\", \"type\": \"card\", \"data\": {\"card_name\": \"Categories\", \"col\": 4}}, {\"id\": \"c5\", \"type\": \"card\", \"data\": {\"card_name\": \"Banking Reference Data\", \"col\": 4}}, {\"id\": \"c6\", \"type\": \"card\", \"data\": {\"card_name\": \"Balances\", \"col\": 4}}, {\"id\": \"c7\", \"type\": \"card\", \"data\": {\"card_name\": \"Statement Entries\", \"col\": 4}}, {\"id\": \"c8\", \"type\": \"card\", \"data\": {\"card_name\": \"Data Quality\", \"col\": 4}}, {\"id\": \"c9\", \"type\": \"card\", \"data\": {\"card_name\": \"Synchronization\", \"col\": 4}}, {\"id\": \"c10\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}]",
+ "number_cards": [],
+ "shortcuts": [],
+ "links": [
+  {
+   "type": "Card Break",
+   "label": "Overview",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Banking Analytics Overview",
+   "link_type": "Page",
+   "link_to": "banking-analytics-center",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Customers",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 11,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Customer Financial Activity",
+   "link_type": "Report",
+   "link_to": "Customer Financial Activity",
+   "is_query_report": 1,
+   "hidden": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Customer",
+   "link_type": "DocType",
+   "link_to": "T24 Customer",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Customer Dashboard",
+   "link_type": "Page",
+   "link_to": "customer-dashboard",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 KYC Authorization",
+   "link_type": "DocType",
+   "link_to": "T24 KYC Authorization",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Banking Customer Directory",
+   "link_type": "Report",
+   "link_to": "Banking Customer Directory",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Customers by Nationality",
+   "link_type": "Report",
+   "link_to": "Customers by Nationality",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Customers by Sector",
+   "link_type": "Report",
+   "link_to": "Customers by Sector",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Customers by Industry",
+   "link_type": "Report",
+   "link_to": "Customers by Industry",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Customers by Residence",
+   "link_type": "Report",
+   "link_to": "Customers by Residence",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Customers by Client Status",
+   "link_type": "Report",
+   "link_to": "Customers by Client Status",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Customers by Account Officer",
+   "link_type": "Report",
+   "link_to": "Customers by Account Officer",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Accounts",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 9,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Account",
+   "link_type": "DocType",
+   "link_to": "T24 Account",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Banking Account Directory",
+   "link_type": "Report",
+   "link_to": "Banking Account Directory",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Accounts by Currency",
+   "link_type": "Report",
+   "link_to": "Accounts by Currency",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Accounts by Category",
+   "link_type": "Report",
+   "link_to": "Accounts by Category",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Accounts by Product",
+   "link_type": "Report",
+   "link_to": "Accounts by Product",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Accounts by Branch",
+   "link_type": "Report",
+   "link_to": "Accounts by Branch",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Accounts by Account Officer",
+   "link_type": "Report",
+   "link_to": "Accounts by Account Officer",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Banking Internal Accounts",
+   "link_type": "Report",
+   "link_to": "Banking Internal Accounts",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Accounts with Posting Restrictions",
+   "link_type": "Report",
+   "link_to": "Accounts with Posting Restrictions",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Customer Accounts",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 7,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Customer Account Link",
+   "link_type": "DocType",
+   "link_to": "T24 Customer Account Link",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Banking Customer Accounts",
+   "link_type": "Report",
+   "link_to": "Banking Customer Accounts",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Bank Cards Directory",
+   "link_type": "Report",
+   "link_to": "Bank Cards Directory",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Card",
+   "link_type": "DocType",
+   "link_to": "T24 Card",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Customer Account Summary",
+   "link_type": "Report",
+   "link_to": "Customer Account Summary",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Customers with Multiple Verified Accounts",
+   "link_type": "Report",
+   "link_to": "Customers with Multiple Verified Accounts",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Accounts with Unresolved Ownership",
+   "link_type": "Report",
+   "link_to": "Accounts with Unresolved Ownership",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Categories",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Category",
+   "link_type": "DocType",
+   "link_to": "T24 Category",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Banking Reference Data",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Reference Data",
+   "link_type": "DocType",
+   "link_to": "T24 Reference Data",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Balances",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 6,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Balances and Branches Report",
+   "link_type": "Report",
+   "link_to": "T24 Balances and Branches Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Financial Position and GL",
+   "link_type": "Report",
+   "link_to": "T24 Financial Position and GL",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 GL Balance",
+   "link_type": "DocType",
+   "link_to": "T24 GL Balance",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Balance Observation",
+   "link_type": "DocType",
+   "link_to": "T24 Balance Observation",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Balance Observation Report",
+   "link_type": "Report",
+   "link_to": "Balance Observation Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Balance Data Quality Report",
+   "link_type": "Report",
+   "link_to": "Balance Data Quality Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Statement Entries",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 9,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Statement Entry",
+   "link_type": "DocType",
+   "link_to": "T24 Statement Entry",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Statement Entry Directory",
+   "link_type": "Report",
+   "link_to": "Statement Entry Directory",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Statement Entries by Date",
+   "link_type": "Report",
+   "link_to": "Statement Entries by Date",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Statement Entries by Account",
+   "link_type": "Report",
+   "link_to": "Statement Entries by Account",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Statement Entries by Transaction Code",
+   "link_type": "Report",
+   "link_to": "Statement Entries by Transaction Code",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Statement Entries by Currency",
+   "link_type": "Report",
+   "link_to": "Statement Entries by Currency",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Statement Entries by Classification",
+   "link_type": "Report",
+   "link_to": "Statement Entries by Classification",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Transaction Code Class",
+   "link_type": "DocType",
+   "link_to": "T24 Transaction Code Class",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Sign Convention",
+   "link_type": "DocType",
+   "link_to": "T24 Sign Convention",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Data Quality",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 4,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "DWH Field Completeness Report",
+   "link_type": "Report",
+   "link_to": "DWH Field Completeness Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "DWH Data Quality Report",
+   "link_type": "Report",
+   "link_to": "DWH Data Quality Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "DWH Data Source Verification Report",
+   "link_type": "Report",
+   "link_to": "DWH Data Source Verification Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Data Source",
+   "link_type": "DocType",
+   "link_to": "T24 Data Source",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Synchronization",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 2,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Sync Log",
+   "link_type": "DocType",
+   "link_to": "T24 Sync Log",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Synchronization Activity Report",
+   "link_type": "Report",
+   "link_to": "T24 Synchronization Activity Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Reports",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Financial Integration Center",
+   "link_type": "Page",
+   "link_to": "financial-integration-center",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  }
+ ]
+}

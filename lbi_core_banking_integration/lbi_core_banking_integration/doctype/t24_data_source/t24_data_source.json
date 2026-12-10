@@ -1,0 +1,213 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Data Source",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "enquiry",
+   "label": "Enquiry",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "criteria",
+   "label": "Criteria Tested",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "source_group",
+   "label": "Group",
+   "fieldtype": "Select",
+   "options": "Customer\nAccount\nRelationship\nBalance\nStatement\nReference Data\nOther",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "success",
+   "label": "Success",
+   "fieldtype": "Check",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "records_returned",
+   "label": "Records Returned",
+   "fieldtype": "Int",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "records_imported",
+   "label": "Records Imported",
+   "fieldtype": "Int",
+   "read_only": 1
+  },
+  {
+   "fieldname": "records_updated",
+   "label": "Records Updated",
+   "fieldtype": "Int",
+   "read_only": 1
+  },
+  {
+   "fieldname": "records_skipped",
+   "label": "Records Skipped",
+   "fieldtype": "Int",
+   "read_only": 1
+  },
+  {
+   "fieldname": "duration_seconds",
+   "label": "Execution Duration (s)",
+   "fieldtype": "Float",
+   "read_only": 1
+  },
+  {
+   "fieldname": "response_chars",
+   "label": "Response Size (chars)",
+   "fieldtype": "Int",
+   "read_only": 1
+  },
+  {
+   "fieldname": "columns",
+   "label": "Columns Returned",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "missing_fields",
+   "label": "Expected Fields Not Returned",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "limitations",
+   "label": "Source Limitations",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "error",
+   "label": "Error",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "verification",
+   "label": "Source Verification Status",
+   "fieldtype": "Select",
+   "options": "Verified\nVerified with limits\nFailed\nNot available",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "sb_lin",
+   "label": "Lineage",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "connection",
+   "label": "Connection Profile",
+   "fieldtype": "Link",
+   "options": "T24 Connection Settings",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "t24_company",
+   "label": "T24 Company",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_enquiry",
+   "label": "Source Enquiry",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_criteria",
+   "label": "Source Criteria",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sync_log",
+   "label": "Synchronization Run",
+   "fieldtype": "Link",
+   "options": "T24 Sync Log",
+   "read_only": 1
+  },
+  {
+   "fieldname": "retrieved_on",
+   "label": "Retrieval Timestamp",
+   "fieldtype": "Datetime",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "verification_status",
+   "label": "Verification Status",
+   "fieldtype": "Data",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "enquiry",
+  "criteria",
+  "source_group",
+  "success",
+  "records_returned",
+  "records_imported",
+  "records_updated",
+  "records_skipped",
+  "duration_seconds",
+  "response_chars",
+  "columns",
+  "missing_fields",
+  "limitations",
+  "error",
+  "verification",
+  "sb_lin",
+  "connection",
+  "t24_company",
+  "source_enquiry",
+  "source_criteria",
+  "sync_log",
+  "retrieved_on",
+  "verification_status"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Auditor",
+   "read": 1,
+   "report": 1
+  }
+ ],
+ "autoname": "format:T24DS-{#####}",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "title_field": "enquiry"
+}

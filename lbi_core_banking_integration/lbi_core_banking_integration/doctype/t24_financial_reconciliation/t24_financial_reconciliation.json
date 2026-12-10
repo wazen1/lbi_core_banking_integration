@@ -1,0 +1,153 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Financial Reconciliation",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "posting_batch",
+   "label": "Posting Batch",
+   "fieldtype": "Link",
+   "options": "T24 Posting Batch",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "connection",
+   "label": "T24 Connection Profile",
+   "fieldtype": "Link",
+   "options": "T24 Connection Settings",
+   "fetch_from": "posting_batch.connection",
+   "read_only": 1
+  },
+  {
+   "fieldname": "company",
+   "label": "Company",
+   "fieldtype": "Link",
+   "options": "Company",
+   "fetch_from": "posting_batch.company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb1",
+   "label": null,
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "expected_reference",
+   "label": "Expected T24 Reference",
+   "fieldtype": "Data",
+   "description": "T24 transaction reference to look for. Empty = matching is Inconclusive when entries exist."
+  },
+  {
+   "fieldname": "accounting_date",
+   "label": "Accounting Date",
+   "fieldtype": "Date",
+   "description": "Optional; compared with the entry value date."
+  },
+  {
+   "fieldname": "status",
+   "label": "Reconciliation Status",
+   "fieldtype": "Select",
+   "options": "Not Checked\nNo Matching Entries\nPartially Matched\nFully Matched\nAmount Mismatch\nCurrency Mismatch\nReference Mismatch\nPossible Duplicate\nInconclusive\nVerification Failed",
+   "default": "Not Checked",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "sign_convention_verified",
+   "label": "Sign Convention Verified",
+   "fieldtype": "Check",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb",
+   "label": "Result",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "checked_on",
+   "label": "Checked On",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "checked_by",
+   "label": "Checked By",
+   "fieldtype": "Link",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "message",
+   "label": "Summary",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "lines",
+   "label": "Comparison",
+   "fieldtype": "Table",
+   "options": "T24 Reconciliation Line",
+   "read_only": 1
+  },
+  {
+   "fieldname": "disclaimer",
+   "label": "Note",
+   "fieldtype": "HTML",
+   "options": "<p class='text-muted'>Read-only check. A successful enquiry is not proof of posting. The local dry-run batch is never changed by this result.</p>"
+  }
+ ],
+ "field_order": [
+  "posting_batch",
+  "connection",
+  "company",
+  "cb1",
+  "expected_reference",
+  "accounting_date",
+  "status",
+  "sign_convention_verified",
+  "sb",
+  "checked_on",
+  "checked_by",
+  "message",
+  "lines",
+  "disclaimer"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "autoname": "format:T24REC-{#####}",
+ "title_field": "posting_batch"
+}

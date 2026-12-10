@@ -1,0 +1,9 @@
+{
+ "doctype": "Page",
+ "name": "financial-integration-center",
+ "page_name": "financial-integration-center",
+ "title": "Financial Integration Center",
+ "module": "LBI Core Banking Integration",
+ "standard": "Yes",
+ "roles": [{"role": "System Manager"}, {"role": "T24 Integration Manager"}, {"role": "Accounts Manager"}, {"role": "Accounts User"}, {"role": "T24 Posting Maker"}, {"role": "T24 Posting Checker"}, {"role": "T24 Integration Auditor"}]
+}

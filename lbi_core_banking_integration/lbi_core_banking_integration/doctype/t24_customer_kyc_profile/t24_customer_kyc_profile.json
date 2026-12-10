@@ -1,0 +1,306 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Customer KYC Profile",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "kyc_key",
+   "label": "Unique Key",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "customer_id",
+   "label": "Customer ID",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "sb1",
+   "label": "Identity and social",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "date_of_birth",
+   "label": "Date of Birth",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "age",
+   "label": "Age",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gender",
+   "label": "Gender",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "marital_status",
+   "label": "Marital Status",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "dependents",
+   "label": "Number of Dependents",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb2",
+   "label": "Address",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "street",
+   "label": "Street",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "building_name",
+   "label": "Building Name",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "building_number",
+   "label": "Building Number",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "flat_number",
+   "label": "Flat Number",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "city",
+   "label": "Town / City",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "post_code",
+   "label": "Post Code",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "po_box",
+   "label": "PO Box",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "country",
+   "label": "Country",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address_country",
+   "label": "Address Country",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address_type",
+   "label": "Address Type",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address_text",
+   "label": "Address",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb3",
+   "label": "Contact channels",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "residence_phone",
+   "label": "Residence Phone",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "office_phone",
+   "label": "Office Phone",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile",
+   "label": "Mobile",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "email",
+   "label": "Email",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "fax",
+   "label": "Fax",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "preferred_channel",
+   "label": "Preferred Channel",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "communication_type",
+   "label": "Communication Type",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "internet_banking",
+   "label": "Internet Banking",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_banking",
+   "label": "Mobile Banking",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "secure_message",
+   "label": "Secure Message",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb4",
+   "label": "Lineage",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "connection",
+   "label": "Connection Profile",
+   "fieldtype": "Link",
+   "options": "T24 Connection Settings",
+   "read_only": 1
+  },
+  {
+   "fieldname": "t24_company",
+   "label": "T24 Company",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "groups_fetched",
+   "label": "Groups Fetched",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "identity_enquiry",
+   "label": "Identity Source Enquiry",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address_enquiry",
+   "label": "Address/Contact Source Enquiry",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sync_log",
+   "label": "Synchronization Run",
+   "fieldtype": "Link",
+   "options": "T24 Sync Log",
+   "read_only": 1
+  },
+  {
+   "fieldname": "retrieved_on",
+   "label": "Retrieval Timestamp",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "kyc_key",
+  "customer_id",
+  "sb1",
+  "date_of_birth",
+  "age",
+  "gender",
+  "marital_status",
+  "dependents",
+  "sb2",
+  "street",
+  "building_name",
+  "building_number",
+  "flat_number",
+  "city",
+  "post_code",
+  "po_box",
+  "country",
+  "address_country",
+  "address_type",
+  "address_text",
+  "sb3",
+  "residence_phone",
+  "office_phone",
+  "mobile",
+  "email",
+  "fax",
+  "preferred_channel",
+  "communication_type",
+  "internet_banking",
+  "mobile_banking",
+  "secure_message",
+  "sb4",
+  "connection",
+  "t24_company",
+  "groups_fetched",
+  "identity_enquiry",
+  "address_enquiry",
+  "sync_log",
+  "retrieved_on"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "report": 1
+  }
+ ],
+ "autoname": "format:T24KYC-{#####}",
+ "title_field": "customer_id",
+ "sort_field": "creation",
+ "sort_order": "DESC"
+}

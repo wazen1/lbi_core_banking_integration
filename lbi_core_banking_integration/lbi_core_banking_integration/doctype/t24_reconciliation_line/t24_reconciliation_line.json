@@ -1,0 +1,91 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Reconciliation Line",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "istable": 1,
+ "editable_grid": 1,
+ "fields": [
+  {
+   "fieldname": "side",
+   "label": "Side",
+   "fieldtype": "Select",
+   "options": "Debit\nCredit",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "target_type",
+   "label": "Target Type",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "target",
+   "label": "T24 Target",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "transaction_code",
+   "label": "Transaction Code",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount",
+   "label": "Expected Amount",
+   "fieldtype": "Float",
+   "read_only": 1,
+   "precision": "2",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "retrieved_count",
+   "label": "Entries Retrieved",
+   "fieldtype": "Int",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Not Checked\nNo Matching Entries\nPartially Matched\nFully Matched\nAmount Mismatch\nCurrency Mismatch\nReference Mismatch\nPossible Duplicate\nInconclusive\nVerification Failed",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "matched_entry",
+   "label": "Matched T24 Entry ID",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "message",
+   "label": "Message",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "side",
+  "target_type",
+  "target",
+  "transaction_code",
+  "amount",
+  "currency",
+  "retrieved_count",
+  "status",
+  "matched_entry",
+  "message"
+ ],
+ "permissions": []
+}

@@ -1,0 +1,337 @@
+{
+ "doctype": "Workspace",
+ "name": "Financial Integration Center",
+ "label": "Financial Integration Center",
+ "title": "Financial Integration Center",
+ "module": "LBI Core Banking Integration",
+ "public": 1,
+ "is_hidden": 0,
+ "icon": "accounting",
+ "indicator_color": "green",
+ "sequence_id": 51.0,
+ "content": "[{\"id\": \"h0\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Financial Integration Center</b></span>\", \"col\": 12}}, {\"id\": \"c0\", \"type\": \"card\", \"data\": {\"card_name\": \"Overview\", \"col\": 4}}, {\"id\": \"c1\", \"type\": \"card\", \"data\": {\"card_name\": \"Accounting Mapping\", \"col\": 4}}, {\"id\": \"c2\", \"type\": \"card\", \"data\": {\"card_name\": \"Accounting Operations\", \"col\": 4}}, {\"id\": \"c3\", \"type\": \"card\", \"data\": {\"card_name\": \"Posting Queue\", \"col\": 4}}, {\"id\": \"c4\", \"type\": \"card\", \"data\": {\"card_name\": \"Approvals\", \"col\": 4}}, {\"id\": \"c5\", \"type\": \"card\", \"data\": {\"card_name\": \"Reconciliation\", \"col\": 4}}, {\"id\": \"c6\", \"type\": \"card\", \"data\": {\"card_name\": \"Exceptions\", \"col\": 4}}, {\"id\": \"c7\", \"type\": \"card\", \"data\": {\"card_name\": \"Audit and Compliance\", \"col\": 4}}, {\"id\": \"c8\", \"type\": \"card\", \"data\": {\"card_name\": \"Synchronization\", \"col\": 4}}, {\"id\": \"c9\", \"type\": \"card\", \"data\": {\"card_name\": \"Execution Readiness\", \"col\": 4}}]",
+ "number_cards": [],
+ "shortcuts": [],
+ "links": [
+  {
+   "type": "Card Break",
+   "label": "Overview",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Financial Integration Center (Summary)",
+   "link_type": "Page",
+   "link_to": "financial-integration-center",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Accounting Mapping",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 3,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Chart of Accounts Mapping",
+   "link_type": "Page",
+   "link_to": "chart-of-accounts-mapping",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Account Mapping Report",
+   "link_type": "Report",
+   "link_to": "T24 Account Mapping Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Unmapped Accounts Report",
+   "link_type": "Report",
+   "link_to": "T24 Unmapped Accounts Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Accounting Operations",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 4,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Accounting Events Report",
+   "link_type": "Report",
+   "link_to": "T24 Accounting Events Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Accounting Integration Dashboard",
+   "link_type": "Page",
+   "link_to": "accounting-integration-dashboard",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Asset Integration Dashboard",
+   "link_type": "Page",
+   "link_to": "asset-integration-dashboard",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Asset Depreciation Reconciliation Report",
+   "link_type": "Report",
+   "link_to": "T24 Asset Depreciation Reconciliation Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Posting Queue",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 2,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Financial Posting Queue",
+   "link_type": "Page",
+   "link_to": "financial-posting-queue",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Posting Queue Report",
+   "link_type": "Report",
+   "link_to": "T24 Posting Queue Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Approvals",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 2,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Pending Transactions Ageing Report",
+   "link_type": "Report",
+   "link_to": "T24 Pending Transactions Ageing Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Approval History Report",
+   "link_type": "Report",
+   "link_to": "T24 Approval History Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Reconciliation",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 6,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Balances and Branches Report",
+   "link_type": "Report",
+   "link_to": "T24 Balances and Branches Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Financial Position and GL",
+   "link_type": "Report",
+   "link_to": "T24 Financial Position and GL",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Transaction Reconciliation Report",
+   "link_type": "Report",
+   "link_to": "T24 Transaction Reconciliation Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Account Balance Reconciliation Report",
+   "link_type": "Report",
+   "link_to": "T24 Account Balance Reconciliation Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Financial Verification (read-only enquiries)",
+   "link_type": "Page",
+   "link_to": "financial-reconciliation",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Reconciliation Evidence",
+   "link_type": "DocType",
+   "link_to": "T24 Reconciliation Evidence",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Exceptions",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Integration Exceptions Report",
+   "link_type": "Report",
+   "link_to": "T24 Integration Exceptions Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Audit and Compliance",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 2,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Financial Audit Trail Report",
+   "link_type": "Report",
+   "link_to": "T24 Financial Audit Trail Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Integration Audit",
+   "link_type": "DocType",
+   "link_to": "T24 Integration Audit",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Synchronization",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 2,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Synchronization Activity Report",
+   "link_type": "Report",
+   "link_to": "T24 Synchronization Activity Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "T24 Sync Log",
+   "link_type": "DocType",
+   "link_to": "T24 Sync Log",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "only_for": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Execution Readiness",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "T24 Execution Readiness Report",
+   "link_type": "Report",
+   "link_to": "T24 Execution Readiness Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0,
+   "only_for": ""
+  }
+ ]
+}

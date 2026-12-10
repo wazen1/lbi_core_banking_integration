@@ -1,0 +1,472 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Customer",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "editable_grid": 1,
+ "track_changes": 0,
+ "fields": [
+  {
+   "fieldname": "t24_key",
+   "label": "Unique Key",
+   "fieldtype": "Data",
+   "unique": 1,
+   "read_only": 1,
+   "hidden": 0
+  },
+  {
+   "fieldname": "connection",
+   "label": "Connection Profile",
+   "fieldtype": "Link",
+   "options": "T24 Connection Settings",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "t24_company",
+   "label": "T24 Company",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "t24_record_id",
+   "label": "T24 Record ID",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "customer_id",
+   "label": "Customer ID / CIF",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "last_synchronization",
+   "label": "Last Synchronization Date",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_system",
+   "label": "Source System",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "default": "Temenos T24 R22"
+  },
+  {
+   "fieldname": "sync_status",
+   "label": "Synchronization Status",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "customer_name",
+   "label": "Name",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "full_name",
+   "label": "Full Name",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "short_name",
+   "label": "Short Name",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mnemonic",
+   "label": "Mnemonic",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "customer_type",
+   "label": "Customer Type",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "customer_status",
+   "label": "Customer Status",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "client_status",
+   "label": "Client Status (as returned by T24)",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "branch",
+   "label": "Branch",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "language",
+   "label": "Language",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "customer_since",
+   "label": "Customer Since",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_cls",
+   "label": "Customer Classification",
+   "fieldtype": "Section Break",
+   "read_only": 1
+  },
+  {
+   "fieldname": "nationality",
+   "label": "Nationality",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "residence",
+   "label": "Residence",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sector",
+   "label": "Sector",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "industry",
+   "label": "Industry",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "target_group",
+   "label": "Target Group",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_bank",
+   "label": "Banking Information",
+   "fieldtype": "Section Break",
+   "read_only": 1
+  },
+  {
+   "fieldname": "account_officer",
+   "label": "Account Officer",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "customer_segment",
+   "label": "Customer Segment",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "relationship_manager",
+   "label": "Relationship Manager",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_contact",
+   "label": "Contact Information (personal data - only if authorized)",
+   "fieldtype": "Section Break",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_number",
+   "label": "Mobile Number",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address",
+   "label": "Address",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "city",
+   "label": "City",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "country",
+   "label": "Country",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "street",
+   "label": "Street",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "building_name",
+   "label": "Building Name",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "building_number",
+   "label": "Building Number",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "flat_number",
+   "label": "Flat Number",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "post_code",
+   "label": "Post Code",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "po_box",
+   "label": "PO Box",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address_type",
+   "label": "Address Type",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "office_phone_number",
+   "label": "Office Phone Number",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "phone_number",
+   "label": "Telephone Number",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "email",
+   "label": "Email",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_links",
+   "label": "Links",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "linked_erpnext_customer",
+   "label": "Linked ERPNext Customer",
+   "fieldtype": "Link",
+   "options": "Customer",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "cb_l",
+   "label": null,
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "crm_record_type",
+   "label": "CRM Record Type",
+   "fieldtype": "Select",
+   "options": "\nLead\nProspect\nOpportunity"
+  },
+  {
+   "fieldname": "linked_crm_record",
+   "label": "Linked CRM Record",
+   "fieldtype": "Dynamic Link",
+   "options": "crm_record_type"
+  },
+  {
+   "fieldname": "sb_eb",
+   "label": "Electronic Banking Services (T24 raw values)",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "internet_banking",
+   "label": "Internet Banking",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_banking",
+   "label": "Mobile Banking",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "secure_message",
+   "label": "Secure Message",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "preferred_channel",
+   "label": "Preferred Channel",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "communication_type",
+   "label": "Communication Type",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "confidential_indicator",
+   "label": "Confidential Indicator",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_enquiry",
+   "label": "Source Enquiry",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "source_sync_log",
+   "label": "Synchronization Run",
+   "fieldtype": "Link",
+   "options": "T24 Sync Log"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 0,
+   "delete": 0,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "write": 1,
+   "create": 0,
+   "delete": 0,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 0,
+   "create": 0,
+   "delete": 0,
+   "export": 0,
+   "report": 1
+  },
+  {
+   "role": "Sales Manager",
+   "read": 1,
+   "write": 1,
+   "export": 0,
+   "report": 1
+  },
+  {
+   "role": "Sales User",
+   "read": 1,
+   "write": 0,
+   "export": 0,
+   "report": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "field_order": [
+  "t24_key",
+  "connection",
+  "t24_company",
+  "t24_record_id",
+  "customer_id",
+  "last_synchronization",
+  "source_system",
+  "sync_status",
+  "customer_name",
+  "full_name",
+  "short_name",
+  "mnemonic",
+  "customer_type",
+  "customer_status",
+  "client_status",
+  "branch",
+  "language",
+  "customer_since",
+  "sb_cls",
+  "nationality",
+  "residence",
+  "sector",
+  "industry",
+  "target_group",
+  "sb_bank",
+  "account_officer",
+  "customer_segment",
+  "relationship_manager",
+  "sb_contact",
+  "mobile_number",
+  "address",
+  "city",
+  "country",
+  "street",
+  "building_name",
+  "building_number",
+  "flat_number",
+  "post_code",
+  "po_box",
+  "address_type",
+  "office_phone_number",
+  "phone_number",
+  "email",
+  "sb_links",
+  "linked_erpnext_customer",
+  "cb_l",
+  "crm_record_type",
+  "linked_crm_record",
+  "sb_eb",
+  "internet_banking",
+  "mobile_banking",
+  "secure_message",
+  "preferred_channel",
+  "communication_type",
+  "confidential_indicator",
+  "source_enquiry",
+  "source_sync_log"
+ ],
+ "autoname": "field:t24_key",
+ "in_create": 1,
+ "title_field": "customer_name",
+ "search_fields": "customer_id,customer_name,branch,customer_type"
+}

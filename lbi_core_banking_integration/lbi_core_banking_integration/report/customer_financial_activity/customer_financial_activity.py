@@ -1,0 +1,1 @@
+from lbi_core_banking_integration.dwh.customer_financial_report import execute

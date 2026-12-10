@@ -1,0 +1,232 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Statement Entry",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "entry_key",
+   "label": "Unique Key",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "entry_id",
+   "label": "Statement Entry ID",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "account",
+   "label": "T24 Account",
+   "fieldtype": "Link",
+   "options": "T24 Account",
+   "read_only": 1
+  },
+  {
+   "fieldname": "account_number",
+   "label": "Account Number",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "amount_fcy_raw",
+   "label": "Amount (as returned)",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_fcy",
+   "label": "Amount",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "description": "Numeric text exactly as parsed; empty when T24 returned no value (never 0)."
+  },
+  {
+   "fieldname": "amount_lcy_raw",
+   "label": "Local Currency Amount (as returned)",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_lcy",
+   "label": "Local Currency Amount",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "description": "Numeric text exactly as parsed; empty when T24 returned no value (never 0)."
+  },
+  {
+   "fieldname": "amount_sign",
+   "label": "Sign as Returned",
+   "fieldtype": "Select",
+   "options": "\nNegative\nPositive\nZero",
+   "read_only": 1,
+   "description": "Observed sign of the entry amount (the foreign amount, or the local amount when no foreign amount is returned). The debit/credit convention is NOT verified."
+  },
+  {
+   "fieldname": "exchange_rate",
+   "label": "Exchange Rate",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "description": "Numeric text exactly as parsed; empty when T24 returned no value (never 0)."
+  },
+  {
+   "fieldname": "value_date",
+   "label": "Value Date",
+   "fieldtype": "Date",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "value_date_raw",
+   "label": "Value Date (as returned)",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "trans_reference",
+   "label": "Transaction Reference",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "transaction_code",
+   "label": "Transaction Code",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "balance_type",
+   "label": "Balance Type",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "soft_accounting",
+   "label": "Soft Accounting Details",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_lin",
+   "label": "Lineage",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "connection",
+   "label": "Connection Profile",
+   "fieldtype": "Link",
+   "options": "T24 Connection Settings",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "t24_company",
+   "label": "T24 Company",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_enquiry",
+   "label": "Source Enquiry",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_criteria",
+   "label": "Source Criteria",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sync_log",
+   "label": "Synchronization Run",
+   "fieldtype": "Link",
+   "options": "T24 Sync Log",
+   "read_only": 1
+  },
+  {
+   "fieldname": "retrieved_on",
+   "label": "Retrieval Timestamp",
+   "fieldtype": "Datetime",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "verification_status",
+   "label": "Verification Status",
+   "fieldtype": "Data",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "entry_key",
+  "entry_id",
+  "account",
+  "account_number",
+  "currency",
+  "amount_fcy_raw",
+  "amount_fcy",
+  "amount_lcy_raw",
+  "amount_lcy",
+  "amount_sign",
+  "exchange_rate",
+  "value_date",
+  "value_date_raw",
+  "trans_reference",
+  "transaction_code",
+  "balance_type",
+  "soft_accounting",
+  "sb_lin",
+  "connection",
+  "t24_company",
+  "source_enquiry",
+  "source_criteria",
+  "sync_log",
+  "retrieved_on",
+  "verification_status"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Auditor",
+   "read": 1,
+   "report": 1
+  }
+ ],
+ "autoname": "format:T24SE-{#######}",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "title_field": "entry_id"
+}

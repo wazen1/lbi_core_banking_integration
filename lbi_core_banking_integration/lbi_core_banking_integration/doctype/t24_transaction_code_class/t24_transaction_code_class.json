@@ -1,0 +1,171 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Transaction Code Class",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "class_key",
+   "label": "Unique Key",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "connection",
+   "label": "Connection Profile",
+   "fieldtype": "Link",
+   "options": "T24 Connection Settings",
+   "reqd": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "transaction_code",
+   "label": "Transaction Code",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "narrative",
+   "label": "T24 Narrative",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1,
+   "description": "From the T24 TRANSACTION reference data."
+  },
+  {
+   "fieldname": "movement_nature",
+   "label": "Movement Nature",
+   "fieldtype": "Select",
+   "options": "\nCustomer deposit/withdrawal\nTransfer\nFee or charge\nInterest\nReversal or correction\nOther (not a deposit or withdrawal)",
+   "in_list_view": 1,
+   "description": "What this code means for a customer. The direction (deposit or withdrawal, credit or debit) comes from the approved sign convention."
+  },
+  {
+   "fieldname": "suggestion",
+   "label": "Suggestion Source",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "description": "Keyword suggestion from the narrative. Always unverified until reviewed."
+  },
+  {
+   "fieldname": "notes",
+   "label": "Reviewer Notes",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "sb_rev",
+   "label": "Review",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "verification_status",
+   "label": "Verification Status",
+   "fieldtype": "Select",
+   "options": "Unverified\nVerified",
+   "default": "Unverified",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "approval_status",
+   "label": "Approval Status",
+   "fieldtype": "Select",
+   "options": "Pending\nApproved\nRejected\nSuperseded",
+   "default": "Pending",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "verified_by",
+   "label": "Verified By",
+   "fieldtype": "Link",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "verified_on",
+   "label": "Verified On",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_by",
+   "label": "Approved By",
+   "fieldtype": "Link",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_on",
+   "label": "Approved On",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_changed_by",
+   "label": "Last Changed By",
+   "fieldtype": "Link",
+   "options": "User",
+   "read_only": 1,
+   "description": "Creator or last material editor; cannot approve."
+  }
+ ],
+ "field_order": [
+  "class_key",
+  "connection",
+  "transaction_code",
+  "narrative",
+  "movement_nature",
+  "suggestion",
+  "notes",
+  "sb_rev",
+  "verification_status",
+  "approval_status",
+  "verified_by",
+  "verified_on",
+  "approved_by",
+  "approved_on",
+  "last_changed_by"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "export": 0,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Auditor",
+   "read": 1,
+   "report": 1
+  }
+ ],
+ "autoname": "format:T24TCC-{#####}",
+ "sort_field": "transaction_code",
+ "sort_order": "ASC",
+ "title_field": "transaction_code"
+}

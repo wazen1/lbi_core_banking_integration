@@ -96,7 +96,8 @@ app_license = "mit"
 # ------------
 
 # before_install = "lbi_core_banking_integration.install.before_install"
-# after_install = "lbi_core_banking_integration.install.after_install"
+after_install = "lbi_core_banking_integration.install.after_install"
+after_migrate = "lbi_core_banking_integration.install.after_migrate"
 
 # Uninstallation
 # ------------
@@ -279,3 +280,25 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+# Account form: T24 mapping section (no core file changes)
+doctype_js = {"Account": "public/js/account_t24.js", "Asset": "public/js/asset_t24.js", "Asset Category": "public/js/asset_category_t24.js", "Journal Entry": "public/js/journal_entry_t24.js"}
+
+doc_events = {
+	"T24 Account Mapping": {
+		"on_update": "lbi_core_banking_integration.financial_queue.on_mapping_changed",
+		"on_trash": "lbi_core_banking_integration.financial_queue.on_mapping_changed",
+	},
+	"T24 Connection Settings": {"on_update": "lbi_core_banking_integration.financial_queue.on_connection_changed"},
+	"T24 Posting Batch": {"on_update": "lbi_core_banking_integration.financial_queue.on_batch_changed"},
+	"Journal Entry": {
+		"on_submit": [
+			"lbi_core_banking_integration.accounting_engine.on_journal_entry_submit",
+			"lbi_core_banking_integration.asset_integration.on_journal_entry_submit",
+		],
+		"on_cancel": [
+			"lbi_core_banking_integration.accounting_engine.on_journal_entry_cancel",
+			"lbi_core_banking_integration.asset_integration.on_journal_entry_cancel",
+		],
+	}
+}

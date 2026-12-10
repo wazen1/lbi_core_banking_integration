@@ -1,0 +1,654 @@
+Core Banking Integration,التكامل مع المنظومة المصرفية
+Overview,نظرة عامة
+Connection Settings,إعدادات الاتصال
+T24 Categories,التصنيفات المحاسبية
+T24 Accounts,الحسابات المصرفية
+Financial Reports,التقارير المالية
+Account Mapping,ربط الحسابات
+T24 Customers,العملاء
+Synchronization,المزامنة
+Synchronization Logs,سجل المزامنة
+T24 Connection Settings,إعدادات اتصال T24
+T24 Category,تصنيف T24
+T24 Account,حساب T24
+T24 Financial Report,تقرير مالي T24
+T24 Report Line,سطر تقرير T24
+T24 Account Mapping,ربط حسابات T24
+T24 Customer,عميل T24
+T24 Sync Log,سجل مزامنة T24
+Test Connection,اختبار الاتصال
+Test Authentication,اختبار المصادقة
+Check Available Services,فحص الخدمات المتاحة
+Sync Categories,مزامنة التصنيفات
+Sync Accounts,مزامنة الحسابات
+Sync Financial Reports,مزامنة التقارير المالية
+Sync Customers,مزامنة العملاء
+Sync All,مزامنة الكل
+Validate Mapping,التحقق من الربط
+Link to ERPNext Customer,ربط بعميل ERPNext
+Link to CRM,ربط بـ CRM
+T24 Categories Synchronized,التصنيفات المتزامنة
+T24 Accounts Synchronized,الحسابات المتزامنة
+T24 Accounts Mapped,الحسابات المربوطة
+T24 Customers Synchronized,العملاء المتزامنون
+T24 Synchronization Errors,أخطاء المزامنة
+Connection Name,اسم الاتصال
+Environment,البيئة
+Hostname or IP Address,اسم المضيف أو عنوان IP
+Port,المنفذ
+Username,اسم المستخدم
+Password,كلمة المرور
+Connection Status,حالة الاتصال
+Mapping Status,حالة الربط
+ERPNext Account,حساب ERPNext
+T24 Record ID,معرّف سجل T24
+Customer Name,اسم العميل
+Branch,الفرع
+Customer 360,ملف العميل 360
+Refresh Customer,تحديث العميل
+Sync Customer Accounts,مزامنة حسابات العميل
+View Synchronization Log,عرض سجل المزامنة
+Customer Overview,نظرة عامة على العميل
+Basic Information,المعلومات الأساسية
+Contact Information,معلومات الاتصال
+Customer Classification,تصنيف العميل
+Banking Accounts,الحسابات المصرفية
+CRM Information,معلومات إدارة العلاقات
+Create ERPNext Customer,إنشاء عميل ERPNext
+Link to Existing Customer,ربط بعميل موجود
+Create Contact,إنشاء جهة اتصال
+Link to Existing Contact,ربط بجهة اتصال موجودة
+Create Address,إنشاء عنوان
+Create Opportunity,إنشاء فرصة
+Create Customer Request,إنشاء طلب عميل
+Sync Customer by CIF,مزامنة عميل بالرقم
+Bulk Customer Synchronization,مزامنة العملاء الجماعية
+Sync Accounts for this Category,مزامنة حسابات هذا التصنيف
+Leads,العملاء المحتملون
+Opportunities,الفرص
+Contacts,جهات الاتصال
+Communication History,سجل المراسلات
+Customer Requests,طلبات العملاء
+Complaints,الشكاوى
+Follow-up Activities,أنشطة المتابعة
+Notes,ملاحظات
+Last Synchronization,آخر مزامنة
+Synchronization Status,حالة المزامنة
+Not Available,غير متوفر
+Address Information,معلومات العنوان
+Electronic Banking Services,الخدمات المصرفية الإلكترونية
+CRM Activities,أنشطة إدارة العلاقات
+Synchronization History,سجل المزامنة
+T24 Connected Profiles,ملفات الاتصال المتصلة
+Hours Since Last T24 Sync,ساعات منذ آخر مزامنة
+Customer ID / CIF,رقم العميل
+Full Name,الاسم الكامل
+Short Name,الاسم المختصر
+Mnemonic,الرمز المختصر
+Client Status (as returned by T24),حالة العميل (كما وردت من T24)
+Customer Since,عميل منذ
+Nationality,الجنسية
+Sector,القطاع
+Industry,النشاط
+Target Group,المجموعة المستهدفة
+Customer Segment,شريحة العميل
+Relationship Manager,مدير العلاقة
+Account Officer,مسؤول الحساب
+Street,الشارع
+Building Name,اسم المبنى
+Building Number,رقم المبنى
+Flat Number,رقم الشقة
+Post Code,الرمز البريدي
+PO Box,صندوق البريد
+Internet Banking,الخدمات المصرفية عبر الإنترنت
+Mobile Banking,الخدمات المصرفية عبر الجوال
+Secure Message,الرسائل الآمنة
+Preferred Channel,القناة المفضلة
+Communication Type,نوع الاتصال
+Confidential Indicator,مؤشر السرية
+Customer Type (T24 type is not verified),نوع العميل (نوع T24 غير مؤكد)
+Account,الحساب
+Product,المنتج
+Category,التصنيف
+Account numbers are masked for your role.,أرقام الحسابات مخفية حسب صلاحيتك.
+No permission,لا توجد صلاحية
+None,لا يوجد
+Customer,العميل
+Connection Profile,ملف الاتصال
+ERPNext / CRM,ERPNext / إدارة العلاقات
+Find New Customers,البحث عن عملاء جدد
+Search customers with ID greater than,ابحث عن عملاء رقمهم أكبر من
+Select customers to synchronize,اختر العملاء للمزامنة
+Synchronize Selected (max 10),مزامنة المحدد (حتى 10)
+Search,بحث
+Accounting Test Environment,بيئة الاختبار المحاسبي
+T24 Posting Batch (Dry Run Preview),دفعة ترحيل T24 (معاينة تجريبية)
+Accounting Test Company,شركة الاختبار المحاسبي
+Run Dry Run,تشغيل المحاكاة
+Approve,اعتماد
+Reject,رفض
+Financial Reconciliation,المطابقة المالية
+Statement / Category Entry Preview and Batch Verification,معاينة القيود والتحقق من الدفعات
+Reconciliation Results,نتائج المطابقة
+Financial Verification,التحقق المالي
+Run Reconciliation Check,تشغيل فحص المطابقة
+Preview,معاينة
+Check,فحص
+Chart of Accounts Mapping,ربط الشجرة المحاسبية
+Chart of Accounts Mapping (Visual),ربط الشجرة المحاسبية (مرئي)
+ERPNext Chart of Accounts,شجرة حسابات ERPNext
+Mapping Details,تفاصيل الربط
+T24 Accounting Directory,دليل حسابات T24 المحاسبي
+Refresh Categories,تحديث الفئات
+Sync Accounts by Category,مزامنة الحسابات حسب الفئة
+Refresh Selected Account,تحديث الحساب المحدد
+View Synchronization Logs,عرض سجلات المزامنة
+Create Mapping,إنشاء ربط
+Edit Mapping,تعديل الربط
+Remove Mapping,إزالة الربط
+Verify Mapping,التحقق من الربط
+Approve Mapping,اعتماد الربط
+Reject Mapping,رفض الربط
+Suggest Mappings,اقتراح ربط
+Total leaf accounts,إجمالي الحسابات الفرعية
+Eligible accounts,الحسابات المؤهلة
+Mapped accounts,الحسابات المربوطة
+Unmapped accounts,الحسابات غير المربوطة
+Verified mappings,الروابط المتحقق منها
+Approved mappings,الروابط المعتمدة
+Pending mappings,الروابط المعلقة
+Currency mismatches,عدم تطابق العملة
+Ambiguous mappings,الروابط الملتبسة
+Accounting Classification,التصنيف المحاسبي
+Mapping Status,حالة الربط
+Mapping Type,نوع الربط
+Verification Status,حالة التحقق
+Approval Status,حالة الاعتماد
+Unmapped,غير مربوط
+Pending,معلق
+Verified,متحقق منه
+Approved,معتمد
+Rejected,مرفوض
+Invalid,غير صالح
+Ambiguous,ملتبس
+T24 Mapping,ربط T24
+T24 Mapping Status,حالة ربط T24
+View T24 Mapping,عرض ربط T24
+Open T24 Account Details,فتح تفاصيل حساب T24
+Open Chart of Accounts Mapping,فتح ربط الشجرة المحاسبية
+Completion (approved / eligible),نسبة الإنجاز (معتمد / مؤهل)
+Categories with synchronized accounts,فئات لها حسابات متزامنة
+All synchronized categories,جميع الفئات المتزامنة
+Categories with mappings,فئات لها روابط
+Unmapped categories,فئات غير مربوطة
+Categories without synchronized account records,فئات بلا سجلات حسابات متزامنة
+accounts synchronized,الحسابات متزامنة
+confirmed: no accounts in T24,مؤكد: لا حسابات في T24
+accounts exist in T24 but are not synchronized,الحسابات موجودة في T24 لكنها غير متزامنة
+accounts not checked in T24,لم يتم فحص الحسابات في T24
+Unknown,غير معروف
+Balance Sheet,الميزانية العمومية
+Profit and Loss,الأرباح والخسائر
+Internal Account category,فئة حسابات داخلية
+T24 Description,وصف T24
+T24 Accounting Term,مصطلح محاسبي T24
+Accounting Terminology,المصطلحات المحاسبية
+Asset Integration,تكامل الأصول
+Asset Integration Dashboard,لوحة تكامل الأصول
+T24 Asset Event,حدث أصل T24
+T24 Integration,تكامل T24
+T24 Integration Status,حالة تكامل T24
+Asset Cost Account,حساب تكلفة الأصل
+T24 Asset Category,فئة الأصل في T24
+T24 Internal Account,حساب T24 الداخلي
+Depreciation Expense Mapping,ربط مصروف الإهلاك
+Accumulated Depreciation Mapping,ربط مجمع الإهلاك
+Mapping Verification Status,حالة التحقق من الربط
+Mapping Approval Status,حالة اعتماد الربط
+Last Integration Event,آخر حدث تكامل
+Last Posting Batch,آخر دفعة ترحيل
+Reconciliation Status,حالة المطابقة
+Total eligible assets,إجمالي الأصول المؤهلة
+Assets with complete mappings,أصول ربطها مكتمل
+Assets with missing mappings,أصول بلا ربط
+Assets with pending mappings,أصول ربطها معلق
+Depreciation events,أحداث الإهلاك
+Draft posting batches,دفعات ترحيل مسودة
+Failed validations,فحوص فاشلة
+Ready for review,جاهز للمراجعة
+Total depreciation amount by currency,إجمالي الإهلاك حسب العملة
+Missing Mapping,ربط مفقود
+Pending Mapping Approval,اعتماد الربط معلق
+Validation Failed,فشل التحقق
+Draft Posting Batch,دفعة ترحيل مسودة
+Dry Run Completed,اكتملت المحاكاة
+Ready for Review,جاهز للمراجعة
+Posting Disabled,الترحيل معطل
+Source Cancelled,المصدر ملغى
+Not Integrated,غير متكامل
+Accounting Integration,التكامل المحاسبي
+Accounting Integration Dashboard,لوحة متابعة التكامل المحاسبي
+T24 Accounting Event,حدث محاسبي T24
+T24 Integration,التكامل مع النظام المصرفي
+Prepare T24 Preview,تجهيز معاينة T24
+View Accounting Event,عرض الحدث المحاسبي
+View T24 Posting Batch,عرض دفعة ترحيل T24
+Run Dry Run,تشغيل المحاكاة
+Reprocess Integration,إعادة معالجة التكامل
+View Validation Errors,عرض أخطاء التحقق
+Integration Status,حالة التكامل
+Validation Status,حالة التحقق
+Total Debit,إجمالي المدين
+Total Credit,إجمالي الدائن
+Difference,الفرق
+Last Processing Attempt,آخر محاولة معالجة
+Integration Errors,أخطاء التكامل
+Total eligible Journal Entries,إجمالي القيود المؤهلة
+Captured accounting events,الأحداث المحاسبية الملتقطة
+Missing integration events,أحداث تكامل مفقودة
+Mapped entries,قيود مربوطة
+Entries with missing mappings,قيود بلا ربط
+Entries with pending mappings,قيود ربطها معلق
+Completed dry runs,محاكاة مكتملة
+Ready-for-review events,أحداث جاهزة للمراجعة
+Cancelled events,أحداث ملغاة
+Posting disabled events,أحداث الترحيل المعطل
+Missed accounting events,أحداث محاسبية فائتة
+Recover missed events (local only),استرداد الأحداث الفائتة (محلي فقط)
+Depreciation mapping readiness,جاهزية ربط الإهلاك
+Asset cost mapping readiness,جاهزية ربط تكلفة الأصل
+Full asset integration readiness,الجاهزية الكاملة لتكامل الأصل
+Total amounts by currency,إجمالي المبالغ حسب العملة
+Financial Posting Queue,قائمة انتظار الترحيل المالي
+Integration Audit Trail,سجل تدقيق التكامل
+Queue,القائمة
+Dashboard,لوحة المتابعة
+T24 Execution Readiness,جاهزية التنفيذ في T24
+Batch Review,مراجعة الدفعة
+Validate Batch,التحقق من الدفعة
+Submit for Review,إرسال للمراجعة
+Start Review,بدء المراجعة
+Approve,اعتماد
+Reject,رفض
+Return for Correction,إعادة للتصحيح
+Reprocess,إعادة المعالجة
+View Audit History,عرض سجل التدقيق
+View Source Document,عرض المستند المصدر
+Send to T24 (disabled),الإرسال إلى T24 (معطل)
+Pending Review,بانتظار المراجعة
+Pending Approval,بانتظار الاعتماد
+Rejected,مرفوض
+Draft,مسودة
+Approved - Posting On Hold,معتمد - الترحيل معلق
+Source Cancelled,المصدر ملغى
+ERPNext Accounting Entries,قيود ERPNext المحاسبية
+Proposed T24 Entries,قيود T24 المقترحة
+Validation Results,نتائج التحقق
+T24 Execution Blockers,معوقات التنفيذ في T24
+Maker (Submitted By),المُعِد (مرسل المراجعة)
+Approved By (Checker),اعتمد بواسطة (المراجع)
+Posting Availability,إتاحة الترحيل
+Total accounting events,إجمالي الأحداث المحاسبية
+Draft batches,دفعات مسودة
+Pending mapping approvals,اعتمادات ربط معلقة
+Validation failures,إخفاقات التحقق
+Successful dry runs,محاكاة ناجحة
+Rejected batches,دفعات مرفوضة
+Approved batches on hold,دفعات معتمدة معلقة
+Cancelled sources,مصادر ملغاة
+Invalidated approvals,اعتمادات أُبطلت
+Integration exceptions,استثناءات التكامل
+Unresolved T24 execution blockers,معوقات تنفيذ T24 غير المحلولة
+Financial Integration Center,مركز التكامل المالي
+Overview,نظرة عامة
+Accounting Mapping,ربط الحسابات
+Accounting Operations,العمليات المحاسبية
+Posting Queue,قائمة انتظار الترحيل
+Approvals,الاعتمادات
+Reconciliation,المطابقة
+Exceptions,الاستثناءات
+Audit and Compliance,التدقيق والامتثال
+Synchronization,المزامنة
+Execution Readiness,جاهزية التنفيذ
+Total eligible accounting transactions,إجمالي العمليات المحاسبية المؤهلة
+Successfully prepared batches,الدفعات المجهزة بنجاح
+Pending reviews,مراجعات معلقة
+Pending approvals,اعتمادات معلقة
+Cancelled source documents,مستندات مصدر ملغاة
+Executed in T24,المنفذ في T24
+KPI definitions,تعريفات المؤشرات
+Reconciliation results,نتائج المطابقة
+T24 Account Mapping Report,تقرير ربط الحسابات
+T24 Unmapped Accounts Report,تقرير الحسابات غير المربوطة
+T24 Accounting Events Report,تقرير الأحداث المحاسبية
+T24 Posting Queue Report,تقرير قائمة الترحيل
+T24 Integration Exceptions Report,تقرير استثناءات التكامل
+T24 Pending Transactions Ageing Report,تقرير أعمار العمليات المعلقة
+T24 Approval History Report,تقرير سجل الاعتمادات
+T24 Financial Audit Trail Report,تقرير سجل التدقيق المالي
+T24 Transaction Reconciliation Report,تقرير مطابقة العمليات
+T24 Account Balance Reconciliation Report,تقرير مطابقة أرصدة الحسابات
+T24 Asset Depreciation Reconciliation Report,تقرير مطابقة إهلاك الأصول
+T24 Synchronization Activity Report,تقرير نشاط المزامنة
+T24 Execution Readiness Report,تقرير جاهزية التنفيذ
+Banking Analytics Center,مركز التحليلات المصرفية
+Banking Analytics Overview,نظرة عامة على التحليلات المصرفية
+Customers,العملاء
+Accounts,الحسابات
+Customer Accounts,حسابات العملاء
+Categories,الفئات
+Banking Reference Data,البيانات المرجعية المصرفية
+Balances,الأرصدة
+Statement Entries,قيود كشف الحساب
+Data Quality,جودة البيانات
+Reports,التقارير
+Total synchronized customers,إجمالي العملاء المتزامنين
+Total synchronized accounts,إجمالي الحسابات المتزامنة
+Total synchronized categories,إجمالي الفئات المتزامنة
+Verified customer-account relationships,علاقات العميل بالحساب الموثقة
+Imported statement entries,قيود الكشوف المستوردة
+Extraction coverage,تغطية الاستخراج
+Accounts by currency,الحسابات حسب العملة
+Accounts by category,الحسابات حسب الفئة
+Customers by sector,العملاء حسب القطاع
+Customers by nationality,العملاء حسب الجنسية
+Banking Customer Directory,دليل عملاء البنك
+Customers by Nationality,العملاء حسب الجنسية
+Customers by Sector,العملاء حسب القطاع
+Customers by Industry,العملاء حسب الصناعة
+Customers by Residence,العملاء حسب بلد الإقامة
+Customers by Client Status,العملاء حسب حالة العميل
+Customers by Account Officer,العملاء حسب مسؤول الحساب
+Customer Account Summary,ملخص حسابات العملاء
+Customers with Multiple Verified Accounts,عملاء لديهم عدة حسابات موثقة
+Banking Account Directory,دليل الحسابات المصرفية
+Accounts by Currency,الحسابات حسب العملة
+Accounts by Category,الحسابات حسب الفئة
+Accounts by Product,الحسابات حسب المنتج
+Accounts by Branch,الحسابات حسب الفرع
+Accounts by Account Officer,الحسابات حسب مسؤول الحساب
+Banking Customer Accounts,حسابات عملاء البنك
+Banking Internal Accounts,الحسابات الداخلية للبنك
+Accounts with Unresolved Ownership,حسابات ملكيتها غير محسومة
+Accounts with Posting Restrictions,حسابات عليها قيود ترحيل
+Statement Entry Directory,دليل قيود كشف الحساب
+Statement Entries by Date,قيود كشف الحساب حسب التاريخ
+Statement Entries by Account,قيود كشف الحساب حسب الحساب
+Statement Entries by Transaction Code,قيود كشف الحساب حسب رمز العملية
+Statement Entries by Currency,قيود كشف الحساب حسب العملة
+Balance Observation Report,تقرير ملاحظات الأرصدة
+Balance Data Quality Report,تقرير جودة بيانات الأرصدة
+DWH Field Completeness Report,تقرير اكتمال الحقول في المستودع
+DWH Data Quality Report,تقرير جودة بيانات المستودع
+DWH Data Source Verification Report,تقرير التحقق من مصادر بيانات المستودع
+T24 Data Source,مصدر بيانات T24
+T24 Customer Account Link,ربط عميل T24 بالحساب
+T24 Statement Entry,قيد كشف حساب T24
+T24 Balance Observation,ملاحظة رصيد T24
+T24 Reference Data,بيانات T24 المرجعية
+T24 Reconciliation Evidence,أدلة مطابقة T24
+Financial Integration Center (Summary),مركز التكامل المالي (ملخص)
+Financial Verification (read-only enquiries),التحقق المالي (استعلامات للقراءة فقط)
+Profile,الملف التعريفي
+Accounts and Balances,الحسابات والأرصدة
+Financial Movements,الحركات المالية
+Data Quality and Coverage,جودة البيانات والتغطية
+Verified accounts,الحسابات الموثقة
+Balance as returned (ONLINE.ACTUAL.BAL),الرصيد كما وصل (ONLINE.ACTUAL.BAL)
+Stored movements,الحركات المخزنة
+All verified accounts,جميع الحسابات الموثقة
+From,من
+To,إلى
+Show stored movements,عرض الحركات المخزنة
+Fetch from T24 (read-only),جلب من T24 (قراءة فقط)
+Positive as returned,موجب كما وصل
+Negative as returned,سالب كما وصل
+No amount returned,لم يُرجع مبلغ
+Amount (as returned),المبلغ (كما وصل)
+Sign,الإشارة
+Value Date,تاريخ القيمة
+Entries,القيود
+Customer fields,حقول العميل
+Account coverage,تغطية الحسابات
+Movement windows retrieved,نوافذ الحركات المسترجعة
+Not available from T24 (no verified enquiry returns these),غير متاح من T24 (لا يوجد استعلام موثق يعيدها)
+Deposit,إيداع
+Withdrawal,سحب
+Transfer in,تحويل وارد
+Transfer out,تحويل صادر
+Fee or charge,رسوم أو عمولة
+Fee refund,استرداد رسوم
+Interest credited,فوائد دائنة
+Interest debited,فوائد مدينة
+Reversal (credit),عكس قيد (دائن)
+Reversal (debit),عكس قيد (مدين)
+Other credit,دائن آخر
+Other debit,مدين آخر
+Credit,دائن
+Debit,مدين
+Unclassified,غير مصنف
+Classification,التصنيف
+Direction,الاتجاه
+Deposits,الإيداعات
+Deposit total,إجمالي الإيداعات
+Withdrawals,السحوبات
+Withdrawal total,إجمالي السحوبات
+Other classified,مصنف آخر
+Deposits and withdrawals per currency (approved classification only),الإيداعات والسحوبات لكل عملة (بالتصنيف المعتمد فقط)
+Statement Entries by Classification,قيود كشف الحساب حسب التصنيف
+T24 Sign Convention,اتفاقية إشارة T24
+T24 Transaction Code Class,تصنيف رمز عملية T24
+approved code classes,تصنيفات الرموز المعتمدة
+Movement Nature,طبيعة الحركة
+Sign Convention,اتفاقية الإشارة
+The value date is the T24 business date (the Model Bank test data is dated 2022), not necessarily today's date.,تاريخ القيمة هو تاريخ العمل في T24 (بيانات Model Bank التجريبية مؤرخة 2022) وليس بالضرورة تاريخ اليوم.
+Bank cards,البطاقات المصرفية
+Fetch cards from T24 (read-only),جلب البطاقات من T24 (قراءة فقط)
+Accounts checked for cards,حسابات فُحصت بحثاً عن بطاقات
+Card (masked),البطاقة (مقنّعة)
+Card Type,نوع البطاقة
+Card Status (T24),حالة البطاقة (T24)
+No cards found for the checked accounts.,لا توجد بطاقات للحسابات التي فُحصت.
+Accounts queried,الحسابات المستعلَم عنها
+Cards returned,البطاقات المُرجَعة
+Bank Cards Directory,دليل البطاقات المصرفية
+T24 Card,بطاقة T24
+Card Number (masked),رقم البطاقة (مقنّع)
+Card Status (T24 description),حالة البطاقة (وصف T24)
+Summary,الملخص
+Balances by account,الأرصدة حسب الحساب
+accounts,حسابات
+Credit score and reward points,التقييم الائتماني ونقاط المكافآت
+Not available from T24,غير متاح من T24
+Customer Information,معلومات العميل
+KYC Information,معلومات اعرف عميلك (KYC)
+fields available,حقول متاحة
+Fetch KYC documents (read-only),جلب مستندات KYC (قراءة فقط)
+Last interactions (CRM),آخر التفاعلات (CRM)
+Entries per month,القيود لكل شهر
+Movement distribution,توزيع الحركات
+Recent Transactions,آخر الحركات
+Quick Links,روابط سريعة
+View all,عرض الكل
+Documents returned,المستندات المُرجَعة
+KYC documents,مستندات KYC
+Customer number,رقم العميل
+Full name,الاسم الكامل
+Country of residence,بلد الإقامة
+Client status,حالة العميل
+Target group,المجموعة المستهدفة
+Customer since,عميل منذ
+Account officer,مسؤول الحساب
+Customer type,نوع العميل
+Identity document number and expiry,رقم الوثيقة الشخصية وانتهاؤها
+KYC review date and next review,تاريخ مراجعة KYC والمراجعة القادمة
+PEP and sanctions flags,مؤشرات الأشخاص المكشوفين سياسياً والعقوبات
+Date of birth and age,تاريخ الميلاد والعمر
+Gender,الجنس
+Marital status,الحالة الاجتماعية
+Number of dependents,عدد المعالين
+Risk rating,تصنيف المخاطر
+Contact and address,الاتصال والعنوان
+KYC documents on file,مستندات KYC المحفوظة
+Available,متاح
+Returned but empty,أُرجع فارغاً
+Not returned by T24,لم يُرجعه T24
+Excluded by policy,مستبعد بالسياسة
+Restricted,مقيّد
+Not yet queried: use Fetch KYC documents,لم يُستعلم بعد: استخدم جلب مستندات KYC
+T24 returned no document records for this customer,لم يُرجع T24 أي مستند لهذا العميل
+No CRM communications.,لا توجد مراسلات CRM.
+Bank card,بطاقة مصرفية
+
+T24 GL Balance,أرصدة دفتر الأستاذ العام T24
+T24 Balances and Branches Report,تقرير الأرصدة والفروع T24
+T24 Financial Position and GL,تقرير المركز المالي ودفتر الأستاذ العام T24
+Branch Code,رمز الفرع
+Branch Name,اسم الفرع
+Report Head,رأس التقرير
+Report Type,نوع التقرير
+Line No,رقم البند
+Line Description,وصف البند
+Line Type,نوع البند
+Row Kind,نوع السطر
+Line Total,إجمالي البند
+Consol Detail,تفصيل التجميع
+Consol Key,مفتاح التجميع (Consol Key)
+Balance Type,نوع الرصيد
+Foreign Balance,الرصيد بالعملة الأجنبية
+Local Balance,الرصيد بالعملة المحلية
+Line Total (Local),إجمالي البند (محلي)
+View Mode,وضع العرض
+GL Report Head,تقرير الأستاذ العام
+Detail Level,مستوى التفصيل
+Non-Zero Balances Only,الأرصدة غير الصفرية فقط
+Accounts Net Balance (Online),صافي أرصدة الحسابات (Online)
+GL Consol Entries,قيود تجميع الأستاذ العام
+Online Actual Balance,الرصيد الفعلي المباشر
+Net Assets / Liabilities,صافي الأصول والالتزامات
+YTD P&L,أرباح وخسائر العام حتى تاريخه
+Retrieved On,تاريخ الجلب
+Customer Dashboard,لوحة العميل
+Select a T24 customer to open the dashboard.,اختر عميل T24 لفتح اللوحة.
+Fetch KYC data (read-only),جلب بيانات KYC (قراءة فقط)
+KYC data,بيانات KYC
+Personal groups fetched,المجموعات الشخصية المجلوبة
+Not yet fetched,لم تُجلب بعد
+Customer attributes,سمات العميل
+Identity and social,الهوية والبيانات الاجتماعية
+Address,العنوان
+Contact channels,وسائل الاتصال
+Documents and review,المستندات والمراجعة
+Date of birth,تاريخ الميلاد
+Age,العمر
+Street,الشارع
+Building name,اسم المبنى
+Building number,رقم المبنى
+Flat number,رقم الشقة
+Town / city,المدينة
+Post code,الرمز البريدي
+PO box,صندوق البريد
+Country,الدولة
+Address type,نوع العنوان
+Residence phone,هاتف السكن
+Office phone,هاتف العمل
+Mobile,الجوال
+Email,البريد الإلكتروني
+Fax,الفاكس
+Preferred channel,القناة المفضلة
+Communication type,نوع التواصل
+Internet banking,الخدمات المصرفية عبر الإنترنت
+Mobile banking,الخدمات المصرفية عبر الجوال
+Masked for your role,مقنّع حسب صلاحيتك
+Use Fetch KYC data,استخدم جلب بيانات KYC
+Not authorized for extraction,غير مفوّض بالاستخراج
+Not yet extracted,لم تُستخرج بعد
+T24 KYC Authorization,تفويض بيانات KYC من T24
+T24 Customer KYC Profile,ملف KYC الشخصي للعميل
+Customer Profile,ملف العميل
+KYC,اعرف عميلك (KYC)
+Accounts & Balances,الحسابات والأرصدة
+Transactions,المعاملات
+Cards & Products,البطاقات والمنتجات
+Analytics,التحليلات
+More actions,المزيد من الإجراءات
+Read-only towards T24,قراءة فقط تجاه T24
+Extracted banking data is read-only towards T24. Balances are shown per account and currency and are never added together.,البيانات المصرفية المستخرجة للقراءة فقط تجاه T24. تُعرض الأرصدة لكل حساب وعملة ولا تُجمع أبداً.
+Authorized risk ratings are not shown on this page unless your role may view them in KYC.,تصنيفات المخاطر المصرّح بها لا تظهر في هذه الصفحة ما لم تسمح صلاحيتك بعرضها في KYC.
+Select a T24 customer.,اختر عميل T24.
+Status,الحالة
+Segment,الشريحة
+Verified links,روابط مُتحقَّق منها
+Banking cards,البطاقات المصرفية
+Stored transactions,الحركات المخزَّنة
+On checked accounts,على الحسابات المفحوصة
+Count only,العدد فقط
+KYC completeness,اكتمال KYC
+Fields with a source,حقول لها مصدر
+Banking products,المنتجات المصرفية
+Distinct products on accounts,منتجات مميّزة على الحسابات
+Open Data Quality tab,افتح تبويب جودة البيانات
+No combined balance,لا يوجد رصيد مجمّع
+No verified accounts.,لا توجد حسابات مُتحقَّق منها.
+No stored movements.,لا توجد حركات مخزَّنة.
+No stored movements. Use the Transactions tab to fetch them.,لا توجد حركات مخزَّنة. استخدم تبويب المعاملات لجلبها.
+ONLINE.ACTUAL.BAL as returned by T24: meaning and date unverified; never added together.,ONLINE.ACTUAL.BAL كما ورد من T24: المعنى والتاريخ غير مُتحقَّق منهما؛ لا تُجمع الأرصدة أبداً.
+Expiry, holder and limits are not available from T24.,تاريخ الانتهاء واسم حامل البطاقة والحدود غير متاحة من T24.
+Accounts and balances,الحسابات والأرصدة
+Open Customer Record,فتح سجل عميل T24
+Counts only; amounts appear after classification is approved.,الأعداد فقط؛ تظهر المبالغ بعد اعتماد التصنيف.
+By approved classification.,حسب التصنيف المعتمد.
+By sign as returned (classification not approved).,حسب الإشارة كما وردت (التصنيف غير معتمد).
+Personal groups are shown with their T24 status. Restricted fields are never exported here.,تُعرض المجموعات الشخصية بحالة T24. الحقول المقيدة لا تُصدَّر هنا أبداً.
+Financial Transactions,المعاملات المالية
+No amount returned,لم يُرجع مبلغاً
+Only the first rows are shown; narrow the window.,تُعرض الصفوف الأولى فقط؛ ضيّق نافذة التاريخ.
+The value date is the T24 business date, not necessarily today's date.,تاريخ القيمة هو تاريخ العمل في T24 وليس بالضرورة تاريخ اليوم.
+Window limit,حد النافذة
+stored range,النطاق المخزَّن
+days,أيام
+Select one account to fetch.,اختر حساباً واحداً لجلب الحركات.
+Run a read-only T24 enquiry for this account and window?,تشغيل استعلام T24 للقراءة فقط لهذا الحساب والنافذة؟
+Movements,الحركات
+Returned,المُرجَع
+New,جديد
+Already stored,مخزَّن مسبقاً
+Fetch from T24 (read-only),جلب من T24 (قراءة فقط)
+Customer fields verified,حقول العميل المُتحقَّق منها
+Customer fields,حقول العميل
+Account coverage,تغطية الحسابات
+Customer queried for accounts,تم الاستعلام عن حسابات العميل
+Not queried for accounts.,لم يُستعلَم عن الحسابات.
+Movement windows retrieved,نوافذ الحركات المجلوبة
+No movement window has been retrieved yet.,لم يُجلب أي نافذة حركات بعد.
+Not available from T24 (no verified enquiry returns these),غير متاح من T24 (لا يُرجعها استعلام مُتحقَّق منه)
+retrieved,مُجلب
+created,مُنشأ
+updated,مُحدَّث
+failed,فاشل
+Currencies,العملات
+You do not have permission to view banking data for this customer.,ليس لديك صلاحية عرض البيانات المصرفية لهذا العميل.
+Accounts synchronized,تمت مزامنة الحسابات
+Customer created,تم إنشاء العميل
+Contact created,تم إنشاء جهة الاتصال
+Contact linked,تم ربط جهة الاتصال
+Address created,تم إنشاء العنوان
+Opportunity created,تم إنشاء الفرصة
+Request created,تم إنشاء الطلب
+Customer refreshed,تم تحديث العميل
+Reference,المرجع
+Transaction Code,رمز العملية
+Currency,العملة
+Sign,الإشارة
+Field,الحقل
+Has value for this customer,له قيمة لهذا العميل
+Note,ملاحظة
+Window,النافذة
+Imported,مُستورد
+Retrieved,تاريخ الجلب
+Verified and available,مُتحقَّق منه ومتاح
+Unverified meaning,معنى غير مُتحقَّق منه
+Not returned by the enquiry,لم يُرجعه الاستعلام
+Success,نجاح
+
+Customer Financial Activity,التقرير المالي للعملاء والشركات

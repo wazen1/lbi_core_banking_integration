@@ -1,0 +1,9 @@
+{
+ "doctype": "Page",
+ "name": "customer-360",
+ "page_name": "customer-360",
+ "title": "Customer 360",
+ "module": "LBI Core Banking Integration",
+ "standard": "Yes",
+ "roles": [{"role": "System Manager"}, {"role": "T24 Integration Manager"}, {"role": "Accounts Manager"}, {"role": "Sales Manager"}]
+}

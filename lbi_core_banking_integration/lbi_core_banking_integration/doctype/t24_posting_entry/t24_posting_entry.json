@@ -1,0 +1,116 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Posting Entry",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "istable": 1,
+ "editable_grid": 1,
+ "fields": [
+  {
+   "fieldname": "erpnext_account",
+   "label": "ERPNext Account",
+   "fieldtype": "Link",
+   "options": "Account",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "asset_category",
+   "label": "Asset Category",
+   "fieldtype": "Link",
+   "options": "Asset Category"
+  },
+  {
+   "fieldname": "amount",
+   "label": "Amount",
+   "fieldtype": "Float",
+   "reqd": 1,
+   "in_list_view": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "options": "Currency",
+   "in_list_view": 1,
+   "read_only": 1,
+   "description": "Always the batch currency."
+  },
+  {
+   "fieldname": "mapping",
+   "label": "Mapping",
+   "fieldtype": "Link",
+   "options": "T24 Account Mapping",
+   "in_list_view": 1,
+   "description": "Leave empty to resolve an approved mapping automatically (exact match only)."
+  },
+  {
+   "fieldname": "t24_target_type",
+   "label": "T24 Target Type",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "t24_account",
+   "label": "T24 Account",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "t24_category",
+   "label": "T24 Category",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "transaction_code",
+   "label": "Transaction Code",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "mapping_direction",
+   "label": "Mapping Direction",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "position_type",
+   "label": "Position Type",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_row",
+   "label": "Source Row",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "description": "ERPNext source document row (e.g. Journal Entry Account name)."
+  },
+  {
+   "fieldname": "source_reference",
+   "label": "Source Reference",
+   "fieldtype": "Data",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "erpnext_account",
+  "asset_category",
+  "amount",
+  "currency",
+  "mapping",
+  "t24_target_type",
+  "t24_account",
+  "t24_category",
+  "transaction_code",
+  "mapping_direction",
+  "position_type",
+  "source_row",
+  "source_reference"
+ ],
+ "permissions": []
+}

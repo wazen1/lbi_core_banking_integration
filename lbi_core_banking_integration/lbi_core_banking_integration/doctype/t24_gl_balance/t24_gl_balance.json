@@ -1,0 +1,261 @@
+{
+ "doctype": "DocType",
+ "name": "T24 GL Balance",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "gl_key",
+   "label": "GL Key",
+   "fieldtype": "Data",
+   "unique": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection",
+   "label": "Connection Profile",
+   "fieldtype": "Link",
+   "options": "T24 Connection Settings",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "t24_company",
+   "label": "Branch / T24 Company",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "branch_name",
+   "label": "Branch Name",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "report_head",
+   "label": "Report Head",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "report_type",
+   "label": "Report Type",
+   "fieldtype": "Select",
+   "options": "Balance Sheet / GL\nGL Summary\nProfit and Loss\nIFRS9 GL\nIFRS9 P&L\nOther",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "line_no",
+   "label": "Line No",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "line_code",
+   "label": "Line Code",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "line_description",
+   "label": "Line Description",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "line_type",
+   "label": "Line Type",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "is_line_total",
+   "label": "Is Line Total",
+   "fieldtype": "Check",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consol_key",
+   "label": "Consol Key",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "consol_prefix",
+   "label": "Consol Module",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "category_code",
+   "label": "Category Code",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "balance_type",
+   "label": "Balance Type",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "foreign_balance_raw",
+   "label": "Foreign Balance (Raw)",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "foreign_balance",
+   "label": "Foreign Balance",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "local_balance_raw",
+   "label": "Local Balance (Raw)",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "local_balance",
+   "label": "Local Balance",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "line_total_raw",
+   "label": "Line Total (Raw)",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "line_total",
+   "label": "Line Total (Local)",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_lin",
+   "label": "Lineage",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "source_enquiry",
+   "label": "Source Enquiry",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_criteria",
+   "label": "Source Criteria",
+   "fieldtype": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sync_log",
+   "label": "Synchronization Run",
+   "fieldtype": "Link",
+   "options": "T24 Sync Log",
+   "read_only": 1
+  },
+  {
+   "fieldname": "retrieved_on",
+   "label": "Retrieval Timestamp",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "verification_status",
+   "label": "Verification Status",
+   "fieldtype": "Data",
+   "read_only": 1
+  }
+ ],
+ "field_order": [
+  "gl_key",
+  "connection",
+  "t24_company",
+  "branch_name",
+  "report_head",
+  "report_type",
+  "line_no",
+  "line_code",
+  "line_description",
+  "line_type",
+  "is_line_total",
+  "cb1",
+  "consol_key",
+  "consol_prefix",
+  "category_code",
+  "balance_type",
+  "currency",
+  "foreign_balance_raw",
+  "foreign_balance",
+  "local_balance_raw",
+  "local_balance",
+  "line_total_raw",
+  "line_total",
+  "sb_lin",
+  "source_enquiry",
+  "source_criteria",
+  "sync_log",
+  "retrieved_on",
+  "verification_status"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "T24 Integration Auditor",
+   "read": 1,
+   "report": 1
+  }
+ ],
+ "autoname": "field:gl_key",
+ "sort_field": "line_no",
+ "sort_order": "ASC",
+ "title_field": "line_description",
+ "search_fields": "report_head,line_no,line_description,consol_key,t24_company"
+}

@@ -1,0 +1,9 @@
+{
+ "doctype": "Page",
+ "name": "accounting-integration-dashboard",
+ "page_name": "accounting-integration-dashboard",
+ "title": "Accounting Integration Dashboard",
+ "module": "LBI Core Banking Integration",
+ "standard": "Yes",
+ "roles": [{"role": "System Manager"}, {"role": "T24 Integration Manager"}, {"role": "Accounts Manager"}, {"role": "Accounts User"}]
+}

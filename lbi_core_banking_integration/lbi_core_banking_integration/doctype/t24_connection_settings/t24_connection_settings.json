@@ -1,0 +1,355 @@
+{
+ "doctype": "DocType",
+ "name": "T24 Connection Settings",
+ "module": "LBI Core Banking Integration",
+ "custom": 0,
+ "engine": "InnoDB",
+ "editable_grid": 1,
+ "track_changes": 0,
+ "fields": [
+  {
+   "fieldname": "connection_name",
+   "label": "Connection Name",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check",
+   "default": "1"
+  },
+  {
+   "fieldname": "environment",
+   "label": "Environment",
+   "fieldtype": "Select",
+   "options": "Development\nTest\nUAT\nProduction",
+   "default": "Test",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "connector_type",
+   "label": "Connector Type",
+   "fieldtype": "Select",
+   "options": "T24\nREST Gateway\nMock",
+   "default": "T24",
+   "description": "T24 directly or through a transparent proxy; REST Gateway for middleware JSON APIs; Mock for offline tests."
+  },
+  {
+   "fieldname": "gateway_auth",
+   "label": "Gateway Authentication",
+   "fieldtype": "Select",
+   "options": "Basic\nBearer",
+   "default": "Basic",
+   "depends_on": "eval:doc.connector_type == 'REST Gateway'"
+  },
+  {
+   "fieldname": "gateway_token",
+   "label": "Gateway Bearer Token",
+   "fieldtype": "Password",
+   "depends_on": "eval:doc.connector_type == 'REST Gateway' && doc.gateway_auth == 'Bearer'"
+  },
+  {
+   "fieldname": "gateway_rows_path",
+   "label": "Gateway Rows Path",
+   "fieldtype": "Data",
+   "description": "Dot-separated JSON path, e.g. data.accounts. Leave empty for a root array.",
+   "depends_on": "eval:doc.connector_type == 'REST Gateway'"
+  },
+  {
+   "fieldname": "gateway_criteria_parameter",
+   "label": "Gateway Criteria Query Parameter",
+   "fieldtype": "Data",
+   "description": "Only configure if the middleware accepts FIELD:EQ=value criteria under this query parameter.",
+   "depends_on": "eval:doc.connector_type == 'REST Gateway'"
+  },
+  {
+   "fieldname": "mock_response_json",
+   "label": "Offline Mock Fixtures",
+   "fieldtype": "Code",
+   "options": "JSON",
+   "description": "Synthetic data only: {\"Category\": [{\"id\": \"DEMO-100\", \"description\": \"Demo\"}]}. Never a bank response.",
+   "depends_on": "eval:doc.connector_type == 'Mock'"
+  },
+  {
+   "fieldname": "sb_conn",
+   "label": "Connection",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "hostname",
+   "label": "Hostname or IP Address",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1,
+   "description": "T24 server IP or DNS name only, no http:// or path. e.g. <t24-server-ip>. | عنوان IP أو اسم خادم T24 فقط بدون http:// أو مسار."
+  },
+  {
+   "fieldname": "port",
+   "label": "Port",
+   "fieldtype": "Int",
+   "reqd": 1,
+   "description": "JBoss application port of T24 (as provided by the T24 administrator). | منفذ تطبيق T24 على JBoss كما يحدده مسؤول النظام."
+  },
+  {
+   "fieldname": "protocol",
+   "label": "Protocol",
+   "fieldtype": "Select",
+   "options": "HTTP\nHTTPS",
+   "default": "HTTPS",
+   "reqd": 1,
+   "description": "HTTP only for an approved isolated test network; otherwise HTTPS. | HTTP فقط لشبكة اختبار معزولة معتمدة وإلا HTTPS."
+  },
+  {
+   "fieldname": "approved_isolated_test_environment",
+   "label": "Approved Isolated Test Environment (allows HTTP)",
+   "fieldtype": "Check",
+   "description": "HTTP is only permitted when this is ticked and Environment is not Production."
+  },
+  {
+   "fieldname": "verify_ssl",
+   "label": "Verify SSL Certificate",
+   "fieldtype": "Check",
+   "default": "1"
+  },
+  {
+   "fieldname": "cb1",
+   "label": null,
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "integration_method",
+   "label": "Integration Method",
+   "fieldtype": "Select",
+   "options": "REST\nSOAP/OFS",
+   "default": "SOAP/OFS",
+   "reqd": 1,
+   "in_list_view": 1,
+   "description": "SOAP/OFS (processOFS) or REST. Choose the one confirmed by diagnostics. | اختر الطريقة التي أكدها الفحص."
+  },
+  {
+   "fieldname": "rest_service_path",
+   "label": "REST Service Path",
+   "fieldtype": "Data",
+   "description": "Context path of TAFJRestServices, e.g. /<rest-context>/. Verify with Check Available Services. | مسار خدمات TAFJ REST، تحقق منه عبر فحص الخدمات."
+  },
+  {
+   "fieldname": "soap_service_path",
+   "label": "SOAP Service Path",
+   "fieldtype": "Data",
+   "description": "Path of the OFS web service, e.g. /axis2/services/<OFSConnectorServiceWS>. | مسار خدمة OFS (Axis2)."
+  },
+  {
+   "fieldname": "wsdl_url",
+   "label": "WSDL URL",
+   "fieldtype": "Data",
+   "description": "Optional. Full URL or path; blank = SOAP Service Path + ?wsdl. | اختياري؛ إن تُرك فارغاً يُستخدم مسار SOAP مع ?wsdl."
+  },
+  {
+   "fieldname": "sb_auth",
+   "label": "T24 Credentials and Context",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ofs_source",
+   "label": "OFS Source",
+   "fieldtype": "Data",
+   "description": "OFS.SOURCE id defined in T24 for this integration user. | معرّف OFS.SOURCE المعرّف في T24."
+  },
+  {
+   "fieldname": "company_id",
+   "label": "Company ID",
+   "fieldtype": "Data",
+   "description": "T24 company code used in the OFS request, e.g. <company-code>. | رمز شركة T24."
+  },
+  {
+   "fieldname": "username",
+   "label": "Username",
+   "fieldtype": "Data",
+   "reqd": 0,
+   "description": "Dedicated read-only T24 test user. | مستخدم T24 مخصص للاختبار وللقراءة فقط. (Required for authenticated calls; discovery works without.)"
+  },
+  {
+   "fieldname": "password",
+   "label": "Password",
+   "fieldtype": "Password",
+   "reqd": 0,
+   "description": "Stored encrypted; never shown or logged. | مخزّنة مشفرة ولا تُعرض ولا تُسجل. (Required for authenticated calls; discovery works without.)"
+  },
+  {
+   "fieldname": "cb2",
+   "label": null,
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "timeout",
+   "label": "Connection Timeout (seconds)",
+   "fieldtype": "Int",
+   "default": "30"
+  },
+  {
+   "fieldname": "import_contact_details",
+   "label": "Import Personal / Contact Data (phone, email, address, full name)",
+   "fieldtype": "Check",
+   "description": "Disabled by default. Enable only when explicitly authorized. | معطل افتراضياً ولا يُفعّل إلا بتصريح."
+  },
+  {
+   "fieldname": "sb_status",
+   "label": "Status",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "connection_status",
+   "label": "Connection Status",
+   "fieldtype": "Select",
+   "options": "Not Tested\nConnected\nFailed",
+   "default": "Not Tested",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "last_successful_connection",
+   "label": "Last Successful Connection",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb3",
+   "label": null,
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_status_message",
+   "label": "Last Status Message",
+   "fieldtype": "Small Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_services",
+   "label": "Available Services (discovered)",
+   "fieldtype": "Section Break",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "available_services",
+   "label": "Available Services",
+   "fieldtype": "Long Text",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_src",
+   "label": "Synchronization Sources",
+   "fieldtype": "Section Break",
+   "description": "Which T24 enquiry / REST resource feeds each entity. Nothing is guessed: configure only what you have verified."
+  },
+  {
+   "fieldname": "sync_sources",
+   "label": "Sync Sources",
+   "fieldtype": "Table",
+   "options": "T24 Sync Source"
+  },
+  {
+   "fieldname": "sb_cust",
+   "label": "Customer Synchronization Policy",
+   "fieldtype": "Section Break",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "customer_sync_fields",
+   "label": "Customer Fields Allowed to Synchronize",
+   "fieldtype": "Table",
+   "options": "T24 Customer Sync Field",
+   "description": "Empty = default non-personal set. Personal fields (phone, email, address, full name) also need the personal-data switch."
+  },
+  {
+   "fieldname": "cb_bulk",
+   "label": null,
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "allow_bulk_customer_sync",
+   "label": "Allow Bulk Customer Synchronization",
+   "fieldtype": "Check",
+   "description": "Keep OFF until the data scope and source-side filter are verified."
+  },
+  {
+   "fieldname": "bulk_customer_criteria",
+   "label": "Bulk Selection Criteria",
+   "fieldtype": "Data",
+   "depends_on": "allow_bulk_customer_sync",
+   "description": "Mandatory source-side filter, e.g. SECTOR:EQ=<code>. | شرط اختيار إلزامي."
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1
+  },
+  {
+   "role": "T24 Integration Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "field_order": [
+  "connection_name",
+  "enabled",
+  "environment",
+  "connector_type",
+  "gateway_auth",
+  "gateway_token",
+  "gateway_rows_path",
+  "gateway_criteria_parameter",
+  "mock_response_json",
+  "sb_conn",
+  "hostname",
+  "port",
+  "protocol",
+  "approved_isolated_test_environment",
+  "verify_ssl",
+  "cb1",
+  "integration_method",
+  "rest_service_path",
+  "soap_service_path",
+  "wsdl_url",
+  "sb_auth",
+  "ofs_source",
+  "company_id",
+  "username",
+  "password",
+  "cb2",
+  "timeout",
+  "import_contact_details",
+  "sb_status",
+  "connection_status",
+  "last_successful_connection",
+  "cb3",
+  "last_status_message",
+  "sb_services",
+  "available_services",
+  "sb_src",
+  "sync_sources",
+  "sb_cust",
+  "customer_sync_fields",
+  "cb_bulk",
+  "allow_bulk_customer_sync",
+  "bulk_customer_criteria"
+ ],
+ "autoname": "field:connection_name",
+ "title_field": "connection_name",
+ "search_fields": "connection_name,hostname,environment"
+}
