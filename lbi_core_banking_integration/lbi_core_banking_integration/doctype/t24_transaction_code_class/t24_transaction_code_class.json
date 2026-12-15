@@ -45,6 +45,13 @@
    "description": "What this code means for a customer. The direction (deposit or withdrawal, credit or debit) comes from the approved sign convention."
   },
   {
+   "fieldname": "applies_to_card",
+   "label": "Card channel movement",
+   "fieldtype": "Check",
+   "default": 0,
+   "description": "When ticked and approved, statement lines with this code on a card-linked account are counted as card-channel deposits/withdrawals in customer financial reports."
+  },
+  {
    "fieldname": "suggestion",
    "label": "Suggestion Source",
    "fieldtype": "Data",
@@ -122,6 +129,7 @@
   "transaction_code",
   "narrative",
   "movement_nature",
+  "applies_to_card",
   "suggestion",
   "notes",
   "sb_rev",

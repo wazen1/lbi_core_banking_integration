@@ -13,7 +13,8 @@ from frappe import _
 from frappe.utils import flt, now_datetime
 
 from lbi_core_banking_integration.t24 import parsers, sync
-from lbi_core_banking_integration.t24.client import T24Error, get_client
+from lbi_core_banking_integration.connectors import create_client
+from lbi_core_banking_integration.t24.client import T24Error
 
 LIMITS = {"customers": 100, "accounts": 500, "statement_accounts": 5, "statement_entries": 1000}
 THROTTLE_SECONDS = 0.5
@@ -31,7 +32,7 @@ class Run:
 	def __init__(self, connection, sync_type, client=None, limits=None, throttle=THROTTLE_SECONDS):
 		self.connection, self.limits, self.throttle = connection, dict(LIMITS, **(limits or {})), throttle
 		self.settings = frappe.get_doc("T24 Connection Settings", connection)
-		self.client = client or get_client(connection)
+		self.client = client or create_client(self.settings)
 		self.company = self.settings.company_id
 		self.log = sync.create_log(sync_type, connection)
 		self.counts = {"retrieved": 0, "created": 0, "updated": 0, "failed": 0}
@@ -448,10 +449,13 @@ def extract_cards(run: Run, account_numbers: list[str]):
 			code = _first(r, "card_status")
 			acct = frappe.db.get_value("T24 Account", {"connection": run.connection, "account_number": _first(r, "account") or aid})
 			link = frappe.db.get_value("T24 Customer Account Link", {"connection": run.connection, "account_id": _first(r, "account") or aid}, "customer_id")
+			raw_bal = _first(r, "online_actual_bal", "card_balance", "available_balance", "balance")
+			card_bal = _num(raw_bal)
 			vals = dict({"card_key": key, "masked_card": mask_pan(cid), "card_type": ctype,
 				"card_type_name": frappe.db.get_value("T24 Reference Data", {"connection": run.connection, "ref_type": "Card Type", "ref_id": ctype}, "description") if ctype else None,
 				"status_code": code, "status_description": frappe.db.get_value("T24 Reference Data", {"connection": run.connection, "ref_type": "Card Status", "ref_id": code}, "description") if code else None,
-				"account": acct, "account_number": _first(r, "account") or aid, "currency": _first(r, "currency", "ccy"), "customer_id": link},
+				"account": acct, "account_number": _first(r, "account") or aid, "currency": _first(r, "currency", "ccy"), "customer_id": link,
+				"card_balance": card_bal, "card_balance_retrieved_on": now_datetime() if card_bal is not None else None},
 				**{k: v for k, v in run.lineage("%CARD.ISSUE", crit, "Verified criterion; card details limited to the returned columns").items() if k != "retrieved_on"})
 			cname, how = _upsert_doc("T24 Card", "card_key", key, vals)
 			frappe.db.set_value("T24 Card", cname, "retrieved_on", now_datetime(), update_modified=False)

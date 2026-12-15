@@ -61,11 +61,17 @@ class TestCustomerFinancialReport(unittest.TestCase):
         self.assertIsNone(row['deposits'])
 
     def test_cards_do_not_inherit_account_balance_as_card_balance(self):
-        card=frappe._dict(account='A',connection='C',t24_company='BANK',masked_card='123456******1234')
+        card=frappe._dict(account='A',connection='C',t24_company='BANK',masked_card='123456******1234',currency='USD')
         result=self.run_report('Cards',cards=[card])[1][0]
         self.assertEqual(result['card'],card.masked_card)
         self.assertEqual(result['card_balance'],'غير متاح من المصدر')
         self.assertIsNone(result['balance'])
+
+    def test_card_balance_from_source_when_stored(self):
+        card=frappe._dict(account='A',connection='C',t24_company='BANK',masked_card='123456******1234',currency='USD',
+            card_balance='150.00',card_balance_retrieved_on='2026-01-01 12:00:00')
+        result=self.run_report('Cards',cards=[card])[1][0]
+        self.assertEqual(result['card_balance'],'150.00')
 
     def test_movements_detail_and_validation(self):
         result=self.run_report('Movements',entries=[self.entry()])[1][0]

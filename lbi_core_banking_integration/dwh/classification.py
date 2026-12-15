@@ -97,6 +97,14 @@ def approved_classes(connection):
 		fields=["transaction_code", "movement_nature"])}
 
 
+def approved_card_codes(connection):
+	meta = frappe.get_meta("T24 Transaction Code Class")
+	if not meta.has_field("applies_to_card"):
+		return set()
+	return {r.transaction_code for r in frappe.get_all("T24 Transaction Code Class", filters={"connection": connection, "approval_status": "Approved", "verification_status": "Verified", "applies_to_card": 1},
+		pluck="transaction_code")}
+
+
 def direction_of(sign, convention):
 	if sign not in ("Positive", "Negative") or not convention:
 		return None

@@ -96,8 +96,9 @@ app_license = "mit"
 # ------------
 
 # before_install = "lbi_core_banking_integration.install.before_install"
-after_install = "lbi_core_banking_integration.install.after_install"
-after_migrate = "lbi_core_banking_integration.install.after_migrate"
+after_install = ["lbi_core_banking_integration.install.after_install", "lbi_core_banking_integration.bank_crm_setup.install"]
+after_migrate = ["lbi_core_banking_integration.install.after_migrate", "lbi_core_banking_integration.bank_crm_setup.install"]
+after_migrate.append("lbi_core_banking_integration.helpdesk_bridge.install")
 
 # Uninstallation
 # ------------
@@ -283,8 +284,19 @@ after_migrate = "lbi_core_banking_integration.install.after_migrate"
 
 # Account form: T24 mapping section (no core file changes)
 doctype_js = {"Account": "public/js/account_t24.js", "Asset": "public/js/asset_t24.js", "Asset Category": "public/js/asset_category_t24.js", "Journal Entry": "public/js/journal_entry_t24.js"}
+app_include_js = [
+	"/assets/lbi_core_banking_integration/js/bank_crm.js",
+	"/assets/lbi_core_banking_integration/js/bank_crm_lists.js",
+]
 
 doc_events = {
+	"Bank CRM Customer": {
+		"validate": "lbi_core_banking_integration.bank_crm.validate_customer",
+		"on_update": "lbi_core_banking_integration.helpdesk_bridge.sync_profile",
+	},
+	"Bank CRM Complaint": {"validate": "lbi_core_banking_integration.bank_crm.validate_complaint"},
+	"HD Customer": {"validate": "lbi_core_banking_integration.helpdesk_bridge.validate_hd_customer"},
+	"HD Ticket": {"validate": "lbi_core_banking_integration.helpdesk_bridge.validate_ticket"},
 	"T24 Account Mapping": {
 		"on_update": "lbi_core_banking_integration.financial_queue.on_mapping_changed",
 		"on_trash": "lbi_core_banking_integration.financial_queue.on_mapping_changed",

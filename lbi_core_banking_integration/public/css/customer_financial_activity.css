@@ -1,0 +1,44 @@
+.cfa-viz-wrap {
+	margin: 0.75rem 0 1rem;
+	padding: 0.75rem 1rem;
+	background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+	border: 1px solid #dbeafe;
+	border-radius: 8px;
+}
+.cfa-viz-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+	gap: 0.65rem;
+}
+.cfa-kpi {
+	background: #fff;
+	border-radius: 6px;
+	padding: 0.55rem 0.65rem;
+	border: 1px solid #e2e8f0;
+	box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+.cfa-kpi-l {
+	font-size: 11px;
+	color: #64748b;
+	margin: 0 0 0.15rem;
+}
+.cfa-kpi-v {
+	font-size: 1.25rem;
+	font-weight: 700;
+	line-height: 1.2;
+}
+.cfa-kpi-v.green { color: #198754; }
+.cfa-kpi-v.red { color: #dc3545; }
+.cfa-kpi-v.orange { color: #d97706; }
+.cfa-kpi-v.blue { color: #0d6efd; }
+.cfa-pill {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 600;
+}
+.cfa-pill.deposit { background: #d1e7dd; color: #0f5132; }
+.cfa-pill.withdrawal { background: #f8d7da; color: #842029; }
+.cfa-pill.unclassified { background: #fff3cd; color: #664d03; }
+.cfa-pill.card { background: #cfe2ff; color: #084298; }

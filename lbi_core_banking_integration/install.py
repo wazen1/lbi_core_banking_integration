@@ -28,9 +28,16 @@ def ensure_custom_fields():
 def after_migrate():
 	ensure_custom_fields()
 	ensure_roles()
+	sync_banking_doctype_schema()
 	from lbi_core_banking_integration.t24.terminology import ensure_default_terms
 
 	ensure_default_terms()
+
+
+def sync_banking_doctype_schema():
+	"""Reload integration DocTypes so new columns (e.g. T24 Card balance) exist after git pull without a forgotten migrate."""
+	for name in ("T24 Card", "T24 Transaction Code Class"):
+		frappe.reload_doc("LBI Core Banking Integration", "doctype", frappe.scrub(name), force=True)
 
 
 POSTING_ROLES = ("T24 Posting Maker", "T24 Posting Checker", "T24 Integration Auditor")

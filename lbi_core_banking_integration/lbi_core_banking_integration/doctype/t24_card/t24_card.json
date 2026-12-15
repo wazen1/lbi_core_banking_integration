@@ -69,6 +69,19 @@
    "read_only": 1
   },
   {
+   "fieldname": "card_balance",
+   "label": "Card Balance (as returned)",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "description": "Numeric text from T24 when the enquiry returns a balance column; never copied from the linked account."
+  },
+  {
+   "fieldname": "card_balance_retrieved_on",
+   "label": "Card Balance Retrieved On",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
    "fieldname": "customer_id",
    "label": "Customer ID",
    "fieldtype": "Data",
@@ -137,6 +150,8 @@
   "account",
   "account_number",
   "currency",
+  "card_balance",
+  "card_balance_retrieved_on",
   "customer_id",
   "sb_lin",
   "connection",
